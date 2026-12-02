@@ -1,0 +1,1 @@
+Không tìm thấy i915 error state (bình thường nếu đang dùng xe).

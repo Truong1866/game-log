@@ -1,0 +1,4 @@
+Dec 02 22:12:28.163610 mydestop kernel: xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=125
+Dec 02 22:12:28.164493 mydestop kernel: xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=4294967169, lrc_seqno=4294967169, guc_id=125, flags=0x0 in Xwayland [341903]
+Dec 02 22:12:28.165092 mydestop kernel: xe 0000:00:02.0: [drm] Xe device coredump has been created
+Dec 02 22:12:28.165515 mydestop kernel: xe 0000:00:02.0: [drm] Check your /sys/class/drm/card0/device/devcoredump/data
