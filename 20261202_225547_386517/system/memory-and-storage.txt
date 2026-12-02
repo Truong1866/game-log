@@ -1,0 +1,69 @@
+===== free =====
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       4.4Gi       8.0Gi       149Mi       3.4Gi        10Gi
+Swap:          7.6Gi       2.8Gi       4.8Gi
+===== /proc/meminfo =====
+MemTotal:       16002576 kB
+MemFree:         8378020 kB
+MemAvailable:   11401048 kB
+Buffers:           26148 kB
+Cached:          3203116 kB
+SwapCached:         2208 kB
+Active:          2291872 kB
+Inactive:        2453376 kB
+Active(anon):    1262968 kB
+Inactive(anon):   406088 kB
+Active(file):    1028904 kB
+Inactive(file):  2047288 kB
+Unevictable:         192 kB
+Mlocked:             192 kB
+SwapTotal:       8001020 kB
+SwapFree:        5012792 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:            137416 kB
+Writeback:             0 kB
+AnonPages:       1481180 kB
+Mapped:           566276 kB
+Shmem:            153076 kB
+KReclaimable:     288636 kB
+Slab:             507032 kB
+SReclaimable:     288636 kB
+SUnreclaim:       218396 kB
+KernelStack:       26512 kB
+PageTables:        88592 kB
+SecPageTables:      2056 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:    16002308 kB
+Committed_AS:   20366740 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:      127796 kB
+VmallocChunk:          0 kB
+Percpu:            21888 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:    329728 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:    663552 kB
+FilePmdMapped:     79872 kB
+CmaTotal:              0 kB
+CmaFree:               0 kB
+Unaccepted:            0 kB
+Balloon:               0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:    15704140 kB
+DirectMap2M:      708608 kB
+DirectMap1G:           0 kB
+===== swap =====
+NAME       TYPE      SIZE USED PRIO
+/dev/zram0 partition 7.6G 2.8G  100
+===== disk =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  468G  343G  102G  78% /

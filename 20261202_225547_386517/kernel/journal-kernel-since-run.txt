@@ -1,0 +1,2 @@
+Dec 02 22:56:22.133454 mydestop kernel: xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=122
+Dec 02 22:56:22.133921 mydestop kernel: xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=4294967169, lrc_seqno=4294967169, guc_id=122, flags=0x0 in Xwayland [386634]
