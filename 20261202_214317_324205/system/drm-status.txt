@@ -1,0 +1,16 @@
+===== DRM devices =====
+total 0
+drwxr-xr-x   3 root root        100 Dec  2 11:36 .
+drwxr-xr-x  22 root root       4400 Dec  2 19:36 ..
+drwxr-xr-x   2 root root         80 Dec  2 11:36 by-path
+crw-rw----+  1 root video  226,   0 Dec  2 11:36 card0
+crw-rw-rw-   1 root render 226, 128 Dec  2 11:36 renderD128
+===== debugfs mount =====
+TARGET            SOURCE  FSTYPE  OPTIONS
+/sys/kernel/debug debugfs debugfs rw,nosuid,nodev,noexec,relatime
+===== DRM sysfs =====
+/sys/class/drm
+/sys/class/drm/card0
+/sys/class/drm/card0-eDP-1
+/sys/class/drm/card0-HDMI-A-1
+/sys/class/drm/renderD128

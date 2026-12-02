@@ -1,0 +1,9 @@
+RUN_ID=20261202_214317_324205
+START_ISO=2026-12-02T21:43:17+07:00
+START_EPOCH=1796222597
+HOSTNAME=mydestop
+KERNEL=6.18.65-1-cachyos-lts
+GAME_API=DX11
+RENDER_SIZE=1280x720
+OUTPUT_SIZE=1920x1080
+GAME_ARGUMENTS=/home/truong/.local/share/Steam/steamrt64/steam-launch-wrapper -- /home/truong/.local/share/Steam/steamrt64/reaper SteamLaunch AppId=3513350 -- /home/truong/.local/share/Steam/steamapps/common/SteamLinuxRuntime_4/_v2-entry-point --verb=waitforexitandrun -- /home/truong/.local/share/Steam/compatibilitytools.d/DW-Proton\ Latest/proton waitforexitandrun /home/truong/.local/share/Steam/steamapps/common/Wuthering\ Waves/launcher.exe

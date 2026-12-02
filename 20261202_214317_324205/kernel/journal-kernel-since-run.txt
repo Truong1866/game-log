@@ -1,0 +1,4 @@
+Dec 02 21:45:09.058232 mydestop kernel: xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=117
+Dec 02 21:45:09.058905 mydestop kernel: xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=17487, lrc_seqno=17487, guc_id=117, flags=0x0 in Client-Win64-Sh [324785]
+Dec 02 21:45:09.059104 mydestop kernel: xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=17494, lrc_seqno=17494, guc_id=117, flags=0x0 in Client-Win64-Sh [324785]
+Dec 02 21:45:09.059190 mydestop kernel: xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=17499, lrc_seqno=17499, guc_id=117, flags=0x0 in Client-Win64-Sh [324785]

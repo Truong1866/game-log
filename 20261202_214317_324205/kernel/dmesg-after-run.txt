@@ -1,0 +1,1361 @@
+2026-12-02T11:36:10,665620+07:00 Linux version 6.18.65-1-cachyos-lts (linux-cachyos-lts@cachyos) (gcc (GCC) 16.2.1 20261122, GNU ld (GNU Binutils) 2.47) #1 SMP PREEMPT_DYNAMIC Wed, 25 Nov 2026 07:46:32 +0000
+2026-12-02T11:36:10,665620+07:00 Command line: BOOT_IMAGE=/boot/vmlinuz-linux-cachyos-lts root=UUID=4916d227-b1c9-4be2-91af-6cc171e8d31e rw loglevel=3 i915.force_probe=!a7a1 xe.force_probe=a7a1
+2026-12-02T11:36:10,665620+07:00 x86/split lock detection: #AC: crashing the kernel on kernel split_locks and warning on user-space split_locks
+2026-12-02T11:36:10,665620+07:00 BIOS-provided physical RAM map:
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x0000000000000000-0x000000000009dfff] usable
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x000000000009e000-0x000000000009efff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x000000000009f000-0x000000000009ffff] usable
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x00000000000a0000-0x00000000000fffff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x0000000000100000-0x000000006a011fff] usable
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x000000006a012000-0x000000006d111fff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x000000006d112000-0x000000006d23afff] ACPI data
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x000000006d23b000-0x000000006d31bfff] ACPI NVS
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x000000006d31c000-0x0000000072efefff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x0000000072eff000-0x0000000072efffff] usable
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x0000000072f00000-0x0000000078ffffff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x0000000079800000-0x0000000079bfffff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x000000007a000000-0x00000000803fffff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x00000000c0000000-0x00000000cfffffff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x00000000fe000000-0x00000000fe010fff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x00000000fec00000-0x00000000fec00fff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x00000000fed00000-0x00000000fed00fff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x00000000fed20000-0x00000000fed7ffff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x00000000fee00000-0x00000000fee00fff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x00000000ff000000-0x00000000ffffffff] reserved
+2026-12-02T11:36:10,665620+07:00 BIOS-e820: [mem 0x0000000100000000-0x000000047fbfffff] usable
+2026-12-02T11:36:10,665620+07:00 NX (Execute Disable) protection: active
+2026-12-02T11:36:10,665620+07:00 APIC: Static calls initialized
+2026-12-02T11:36:10,665620+07:00 efi: EFI v2.8 by American Megatrends
+2026-12-02T11:36:10,665620+07:00 efi: ACPI=0x6d23a000 ACPI 2.0=0x6d23a014 TPMFinalLog=0x6d287000 SMBIOS=0x7299f000 SMBIOS 3.0=0x7299e000 MEMATTR=0x66ba2118 ESRT=0x669f6e98 INITRD=0x6643ff18 RNG=0x6d14c018 TPMEventLog=0x6d14a018 
+2026-12-02T11:36:10,665620+07:00 random: crng init done
+2026-12-02T11:36:10,665620+07:00 efi: Remove mem84: MMIO range=[0xc0000000-0xcfffffff] (256MB) from e820 map
+2026-12-02T11:36:10,665620+07:00 e820: remove [mem 0xc0000000-0xcfffffff] reserved
+2026-12-02T11:36:10,665620+07:00 efi: Not removing mem85: MMIO range=[0xfe000000-0xfe010fff] (68KB) from e820 map
+2026-12-02T11:36:10,665620+07:00 efi: Not removing mem86: MMIO range=[0xfec00000-0xfec00fff] (4KB) from e820 map
+2026-12-02T11:36:10,665620+07:00 efi: Not removing mem87: MMIO range=[0xfed00000-0xfed00fff] (4KB) from e820 map
+2026-12-02T11:36:10,665620+07:00 efi: Not removing mem89: MMIO range=[0xfee00000-0xfee00fff] (4KB) from e820 map
+2026-12-02T11:36:10,665620+07:00 efi: Remove mem90: MMIO range=[0xff000000-0xffffffff] (16MB) from e820 map
+2026-12-02T11:36:10,665620+07:00 e820: remove [mem 0xff000000-0xffffffff] reserved
+2026-12-02T11:36:10,665620+07:00 SMBIOS 3.5.0 present.
+2026-12-02T11:36:10,665620+07:00 DMI: HP HP Laptop 15-fd0xxx/8BB6, BIOS F.26 04/22/2026
+2026-12-02T11:36:10,665620+07:00 DMI: Memory slots populated: 2/2
+2026-12-02T11:36:10,665620+07:00 tsc: Detected 2600.000 MHz processor
+2026-12-02T11:36:10,665620+07:00 tsc: Detected 2611.200 MHz TSC
+2026-12-02T11:36:10,666902+07:00 e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+2026-12-02T11:36:10,666904+07:00 e820: remove [mem 0x000a0000-0x000fffff] usable
+2026-12-02T11:36:10,666911+07:00 last_pfn = 0x47fc00 max_arch_pfn = 0x400000000
+2026-12-02T11:36:10,666914+07:00 MTRR map: 5 entries (3 fixed + 2 variable; max 23), built from 10 variable MTRRs
+2026-12-02T11:36:10,666916+07:00 x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+2026-12-02T11:36:10,667267+07:00 last_pfn = 0x72f00 max_arch_pfn = 0x400000000
+2026-12-02T11:36:10,673002+07:00 esrt: Reserving ESRT space from 0x00000000669f6e98 to 0x00000000669f6ed0.
+2026-12-02T11:36:10,673007+07:00 e820: update [mem 0x669f6000-0x669f6fff] usable ==> reserved
+2026-12-02T11:36:10,673022+07:00 Using GB pages for direct mapping
+2026-12-02T11:36:10,673186+07:00 Secure boot disabled
+2026-12-02T11:36:10,673186+07:00 RAMDISK: [mem 0x5e282000-0x61311fff]
+2026-12-02T11:36:10,673214+07:00 ACPI: Early table checksum verification disabled
+2026-12-02T11:36:10,673217+07:00 ACPI: RSDP 0x000000006D23A014 000024 (v02 HPQOEM)
+2026-12-02T11:36:10,673219+07:00 ACPI: XSDT 0x000000006D239728 000114 (v01 HPQOEM SLIC-MPC 01072009 AMI  01000013)
+2026-12-02T11:36:10,673224+07:00 ACPI: FACP 0x000000006D234000 000114 (v06 HPQOEM SLIC-MPC 01072009 HP   01000013)
+2026-12-02T11:36:10,673227+07:00 ACPI: DSDT 0x000000006D18C000 0A7830 (v02 HPQOEM 8BB6     01072009 ACPI 20200717)
+2026-12-02T11:36:10,673230+07:00 ACPI: FACS 0x000000006D319000 000040
+2026-12-02T11:36:10,673231+07:00 ACPI: SSDT 0x000000006D235000 003610 (v02 HPQOEM 8BB6     00001000 ACPI 20200717)
+2026-12-02T11:36:10,673233+07:00 ACPI: FIDT 0x000000006D18B000 00009C (v01 HPQOEM 8BB6     01072009 HP   00010013)
+2026-12-02T11:36:10,673235+07:00 ACPI: MSDM 0x000000006D18A000 000055 (v03 HPQOEM SLIC-MPC 00000001 HP   00010013)
+2026-12-02T11:36:10,673237+07:00 ACPI: SSDT 0x000000006D189000 00038C (v02 HPQOEM 8BB6     00000001 ACPI 20200717)
+2026-12-02T11:36:10,673239+07:00 ACPI: SSDT 0x000000006D183000 005D34 (v02 HPQOEM 8BB6     00003000 ACPI 20200717)
+2026-12-02T11:36:10,673241+07:00 ACPI: SSDT 0x000000006D180000 002BA7 (v02 SaSsdt 8BB6     00003000 ACPI 20200717)
+2026-12-02T11:36:10,673243+07:00 ACPI: SSDT 0x000000006D17C000 0033E9 (v02 HPQOEM 8BB6     00003000 ACPI 20200717)
+2026-12-02T11:36:10,673244+07:00 ACPI: HPET 0x000000006D17B000 000038 (v01 HPQOEM 8BB6     01072009 HP   01000013)
+2026-12-02T11:36:10,673246+07:00 ACPI: APIC 0x000000006D17A000 0001DC (v05 HPQOEM 8BB6     01072009 HP   01000013)
+2026-12-02T11:36:10,673248+07:00 ACPI: MCFG 0x000000006D179000 00003C (v01 HPQOEM 8BB6     01072009 HP   01000013)
+2026-12-02T11:36:10,673250+07:00 ACPI: SSDT 0x000000006D16F000 009872 (v02 HPQOEM 8BB6     00001000 ACPI 20200717)
+2026-12-02T11:36:10,673252+07:00 ACPI: UEFI 0x000000006D26D000 000048 (v01 HPQOEM 8BB6     01072009 HP   01000013)
+2026-12-02T11:36:10,673254+07:00 ACPI: NHLT 0x000000006D16E000 000F4E (v00 HPQOEM 8BB6     01072009 HP   01000013)
+2026-12-02T11:36:10,673256+07:00 ACPI: LPIT 0x000000006D16D000 0000CC (v01 HPQOEM 8BB6     01072009 HP   01000013)
+2026-12-02T11:36:10,673258+07:00 ACPI: SSDT 0x000000006D169000 002A83 (v02 HPQOEM 8BB6     00001000 ACPI 20200717)
+2026-12-02T11:36:10,673260+07:00 ACPI: SSDT 0x000000006D15F000 0092F4 (v02 HPQOEM 8BB6     00000000 ACPI 20200717)
+2026-12-02T11:36:10,673261+07:00 ACPI: DBGP 0x000000006D15E000 000034 (v01 HPQOEM 8BB6     01072009 HP   01000013)
+2026-12-02T11:36:10,673264+07:00 ACPI: DBG2 0x000000006D15D000 000054 (v00 HPQOEM 8BB6     01072009 HP   01000013)
+2026-12-02T11:36:10,673265+07:00 ACPI: SSDT 0x000000006D15C000 000F3D (v02 HPQOEM 8BB6     00001000 ACPI 20200717)
+2026-12-02T11:36:10,673267+07:00 ACPI: DMAR 0x000000006D15B000 000088 (v01 HPQOEM 8BB6     00000002 HP   01000013)
+2026-12-02T11:36:10,673269+07:00 ACPI: FPDT 0x000000006D15A000 000044 (v01 HPQOEM 8BB6     01072009 HP   01000013)
+2026-12-02T11:36:10,673271+07:00 ACPI: SSDT 0x000000006D159000 0003DB (v02 HPQOEM 8BB6     00000000 ACPI 20200717)
+2026-12-02T11:36:10,673273+07:00 ACPI: SSDT 0x000000006D155000 0039DA (v02 HPQOEM 8BB6     00003000 ACPI 20200717)
+2026-12-02T11:36:10,673275+07:00 ACPI: SSDT 0x000000006D151000 0039DA (v02 HPQOEM 8BB6     00003000 ACPI 20200717)
+2026-12-02T11:36:10,673277+07:00 ACPI: SSDT 0x000000006D150000 000060 (v01 HPQOEM 8BB6     00000001 ACPI 20200717)
+2026-12-02T11:36:10,673279+07:00 ACPI: TPM2 0x000000006D14F000 00004C (v04 HPQOEM 8BB6     00000001 HP   00000000)
+2026-12-02T11:36:10,673281+07:00 ACPI: PHAT 0x000000006D14E000 0007DC (v01 HPQOEM 8BB6     00000005 HP   0100000D)
+2026-12-02T11:36:10,673282+07:00 ACPI: WSMT 0x000000006D16C000 000028 (v01 HPQOEM 8BB6     01072009 HP   00010013)
+2026-12-02T11:36:10,673284+07:00 ACPI: BGRT 0x000000006D14D000 000038 (v01 HPQOEM 8BB6     01072009 HP   00010013)
+2026-12-02T11:36:10,673286+07:00 ACPI: Reserving FACP table memory at [mem 0x6d234000-0x6d234113]
+2026-12-02T11:36:10,673287+07:00 ACPI: Reserving DSDT table memory at [mem 0x6d18c000-0x6d23382f]
+2026-12-02T11:36:10,673287+07:00 ACPI: Reserving FACS table memory at [mem 0x6d319000-0x6d31903f]
+2026-12-02T11:36:10,673288+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d235000-0x6d23860f]
+2026-12-02T11:36:10,673288+07:00 ACPI: Reserving FIDT table memory at [mem 0x6d18b000-0x6d18b09b]
+2026-12-02T11:36:10,673289+07:00 ACPI: Reserving MSDM table memory at [mem 0x6d18a000-0x6d18a054]
+2026-12-02T11:36:10,673289+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d189000-0x6d18938b]
+2026-12-02T11:36:10,673290+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d183000-0x6d188d33]
+2026-12-02T11:36:10,673290+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d180000-0x6d182ba6]
+2026-12-02T11:36:10,673290+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d17c000-0x6d17f3e8]
+2026-12-02T11:36:10,673291+07:00 ACPI: Reserving HPET table memory at [mem 0x6d17b000-0x6d17b037]
+2026-12-02T11:36:10,673291+07:00 ACPI: Reserving APIC table memory at [mem 0x6d17a000-0x6d17a1db]
+2026-12-02T11:36:10,673292+07:00 ACPI: Reserving MCFG table memory at [mem 0x6d179000-0x6d17903b]
+2026-12-02T11:36:10,673292+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d16f000-0x6d178871]
+2026-12-02T11:36:10,673293+07:00 ACPI: Reserving UEFI table memory at [mem 0x6d26d000-0x6d26d047]
+2026-12-02T11:36:10,673293+07:00 ACPI: Reserving NHLT table memory at [mem 0x6d16e000-0x6d16ef4d]
+2026-12-02T11:36:10,673294+07:00 ACPI: Reserving LPIT table memory at [mem 0x6d16d000-0x6d16d0cb]
+2026-12-02T11:36:10,673294+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d169000-0x6d16ba82]
+2026-12-02T11:36:10,673295+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d15f000-0x6d1682f3]
+2026-12-02T11:36:10,673295+07:00 ACPI: Reserving DBGP table memory at [mem 0x6d15e000-0x6d15e033]
+2026-12-02T11:36:10,673295+07:00 ACPI: Reserving DBG2 table memory at [mem 0x6d15d000-0x6d15d053]
+2026-12-02T11:36:10,673296+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d15c000-0x6d15cf3c]
+2026-12-02T11:36:10,673296+07:00 ACPI: Reserving DMAR table memory at [mem 0x6d15b000-0x6d15b087]
+2026-12-02T11:36:10,673297+07:00 ACPI: Reserving FPDT table memory at [mem 0x6d15a000-0x6d15a043]
+2026-12-02T11:36:10,673297+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d159000-0x6d1593da]
+2026-12-02T11:36:10,673298+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d155000-0x6d1589d9]
+2026-12-02T11:36:10,673298+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d151000-0x6d1549d9]
+2026-12-02T11:36:10,673299+07:00 ACPI: Reserving SSDT table memory at [mem 0x6d150000-0x6d15005f]
+2026-12-02T11:36:10,673299+07:00 ACPI: Reserving TPM2 table memory at [mem 0x6d14f000-0x6d14f04b]
+2026-12-02T11:36:10,673300+07:00 ACPI: Reserving PHAT table memory at [mem 0x6d14e000-0x6d14e7db]
+2026-12-02T11:36:10,673300+07:00 ACPI: Reserving WSMT table memory at [mem 0x6d16c000-0x6d16c027]
+2026-12-02T11:36:10,673301+07:00 ACPI: Reserving BGRT table memory at [mem 0x6d14d000-0x6d14d037]
+2026-12-02T11:36:10,673502+07:00 No NUMA configuration found
+2026-12-02T11:36:10,673502+07:00 Faking a node at [mem 0x0000000000000000-0x000000047fbfffff]
+2026-12-02T11:36:10,673508+07:00 NODE_DATA(0) allocated [mem 0x47fbd5280-0x47fbfffff]
+2026-12-02T11:36:10,673622+07:00 Zone ranges:
+2026-12-02T11:36:10,673622+07:00   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+2026-12-02T11:36:10,673624+07:00   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+2026-12-02T11:36:10,673625+07:00   Normal   [mem 0x0000000100000000-0x000000047fbfffff]
+2026-12-02T11:36:10,673626+07:00   Device   empty
+2026-12-02T11:36:10,673626+07:00 Movable zone start for each node
+2026-12-02T11:36:10,673627+07:00 Early memory node ranges
+2026-12-02T11:36:10,673628+07:00   node   0: [mem 0x0000000000001000-0x000000000009dfff]
+2026-12-02T11:36:10,673629+07:00   node   0: [mem 0x000000000009f000-0x000000000009ffff]
+2026-12-02T11:36:10,673629+07:00   node   0: [mem 0x0000000000100000-0x000000006a011fff]
+2026-12-02T11:36:10,673630+07:00   node   0: [mem 0x0000000072eff000-0x0000000072efffff]
+2026-12-02T11:36:10,673630+07:00   node   0: [mem 0x0000000100000000-0x000000047fbfffff]
+2026-12-02T11:36:10,673632+07:00 Initmem setup node 0 [mem 0x0000000000001000-0x000000047fbfffff]
+2026-12-02T11:36:10,673636+07:00 On node 0, zone DMA: 1 pages in unavailable ranges
+2026-12-02T11:36:10,673637+07:00 On node 0, zone DMA: 1 pages in unavailable ranges
+2026-12-02T11:36:10,673654+07:00 On node 0, zone DMA: 96 pages in unavailable ranges
+2026-12-02T11:36:10,675760+07:00 On node 0, zone DMA32: 36589 pages in unavailable ranges
+2026-12-02T11:36:10,692510+07:00 On node 0, zone Normal: 20736 pages in unavailable ranges
+2026-12-02T11:36:10,692517+07:00 On node 0, zone Normal: 1024 pages in unavailable ranges
+2026-12-02T11:36:10,692539+07:00 Reserving Intel graphics memory at [mem 0x7c800000-0x803fffff]
+2026-12-02T11:36:10,693620+07:00 ACPI: PM-Timer IO Port: 0x1808
+2026-12-02T11:36:10,693629+07:00 ACPI: LAPIC_NMI (acpi_id[0x01] high edge lint[0x1])
+2026-12-02T11:36:10,693631+07:00 ACPI: LAPIC_NMI (acpi_id[0x02] high edge lint[0x1])
+2026-12-02T11:36:10,693631+07:00 ACPI: LAPIC_NMI (acpi_id[0x03] high edge lint[0x1])
+2026-12-02T11:36:10,693632+07:00 ACPI: LAPIC_NMI (acpi_id[0x04] high edge lint[0x1])
+2026-12-02T11:36:10,693632+07:00 ACPI: LAPIC_NMI (acpi_id[0x05] high edge lint[0x1])
+2026-12-02T11:36:10,693633+07:00 ACPI: LAPIC_NMI (acpi_id[0x06] high edge lint[0x1])
+2026-12-02T11:36:10,693633+07:00 ACPI: LAPIC_NMI (acpi_id[0x07] high edge lint[0x1])
+2026-12-02T11:36:10,693633+07:00 ACPI: LAPIC_NMI (acpi_id[0x08] high edge lint[0x1])
+2026-12-02T11:36:10,693634+07:00 ACPI: LAPIC_NMI (acpi_id[0x09] high edge lint[0x1])
+2026-12-02T11:36:10,693634+07:00 ACPI: LAPIC_NMI (acpi_id[0x0a] high edge lint[0x1])
+2026-12-02T11:36:10,693635+07:00 ACPI: LAPIC_NMI (acpi_id[0x0b] high edge lint[0x1])
+2026-12-02T11:36:10,693635+07:00 ACPI: LAPIC_NMI (acpi_id[0x0c] high edge lint[0x1])
+2026-12-02T11:36:10,693635+07:00 ACPI: LAPIC_NMI (acpi_id[0x0d] high edge lint[0x1])
+2026-12-02T11:36:10,693636+07:00 ACPI: LAPIC_NMI (acpi_id[0x0e] high edge lint[0x1])
+2026-12-02T11:36:10,693636+07:00 ACPI: LAPIC_NMI (acpi_id[0x0f] high edge lint[0x1])
+2026-12-02T11:36:10,693636+07:00 ACPI: LAPIC_NMI (acpi_id[0x10] high edge lint[0x1])
+2026-12-02T11:36:10,693637+07:00 ACPI: LAPIC_NMI (acpi_id[0x11] high edge lint[0x1])
+2026-12-02T11:36:10,693637+07:00 ACPI: LAPIC_NMI (acpi_id[0x12] high edge lint[0x1])
+2026-12-02T11:36:10,693638+07:00 ACPI: LAPIC_NMI (acpi_id[0x13] high edge lint[0x1])
+2026-12-02T11:36:10,693638+07:00 ACPI: LAPIC_NMI (acpi_id[0x14] high edge lint[0x1])
+2026-12-02T11:36:10,693639+07:00 ACPI: LAPIC_NMI (acpi_id[0x15] high edge lint[0x1])
+2026-12-02T11:36:10,693639+07:00 ACPI: LAPIC_NMI (acpi_id[0x16] high edge lint[0x1])
+2026-12-02T11:36:10,693639+07:00 ACPI: LAPIC_NMI (acpi_id[0x17] high edge lint[0x1])
+2026-12-02T11:36:10,693640+07:00 ACPI: LAPIC_NMI (acpi_id[0x00] high edge lint[0x1])
+2026-12-02T11:36:10,693676+07:00 IOAPIC[0]: apic_id 2, version 32, address 0xfec00000, GSI 0-119
+2026-12-02T11:36:10,693679+07:00 ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+2026-12-02T11:36:10,693680+07:00 ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+2026-12-02T11:36:10,693684+07:00 ACPI: Using ACPI (MADT) for SMP configuration information
+2026-12-02T11:36:10,693685+07:00 ACPI: HPET id: 0x8086a201 base: 0xfed00000
+2026-12-02T11:36:10,693693+07:00 e820: update [mem 0x669f9000-0x66a0cfff] usable ==> reserved
+2026-12-02T11:36:10,693703+07:00 TSC deadline timer available
+2026-12-02T11:36:10,693706+07:00 CPU topo: Max. logical packages:   1
+2026-12-02T11:36:10,693706+07:00 CPU topo: Max. logical dies:       1
+2026-12-02T11:36:10,693707+07:00 CPU topo: Max. dies per package:   1
+2026-12-02T11:36:10,693709+07:00 CPU topo: Max. threads per core:   2
+2026-12-02T11:36:10,693709+07:00 CPU topo: Num. cores per package:    10
+2026-12-02T11:36:10,693710+07:00 CPU topo: Num. threads per package:  12
+2026-12-02T11:36:10,693710+07:00 CPU topo: Allowing 12 present CPUs plus 0 hotplug CPUs
+2026-12-02T11:36:10,693723+07:00 PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+2026-12-02T11:36:10,693725+07:00 PM: hibernation: Registered nosave memory: [mem 0x0009e000-0x0009efff]
+2026-12-02T11:36:10,693726+07:00 PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x000fffff]
+2026-12-02T11:36:10,693727+07:00 PM: hibernation: Registered nosave memory: [mem 0x669f6000-0x669f6fff]
+2026-12-02T11:36:10,693728+07:00 PM: hibernation: Registered nosave memory: [mem 0x669f9000-0x66a0cfff]
+2026-12-02T11:36:10,693729+07:00 PM: hibernation: Registered nosave memory: [mem 0x6a012000-0x72efefff]
+2026-12-02T11:36:10,693729+07:00 PM: hibernation: Registered nosave memory: [mem 0x72f00000-0xffffffff]
+2026-12-02T11:36:10,693731+07:00 [mem 0x80400000-0xfdffffff] available for PCI devices
+2026-12-02T11:36:10,693732+07:00 Booting paravirtualized kernel on bare hardware
+2026-12-02T11:36:10,693735+07:00 clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+2026-12-02T11:36:10,700912+07:00 setup_percpu: NR_CPUS:8192 nr_cpumask_bits:12 nr_cpu_ids:12 nr_node_ids:1
+2026-12-02T11:36:10,701296+07:00 percpu: Embedded 63 pages/cpu s221184 r8192 d28672 u262144
+2026-12-02T11:36:10,701300+07:00 pcpu-alloc: s221184 r8192 d28672 u262144 alloc=1*2097152
+2026-12-02T11:36:10,701302+07:00 pcpu-alloc: [0] 00 01 02 03 04 05 06 07 [0] 08 09 10 11 -- -- -- -- 
+2026-12-02T11:36:10,701315+07:00 Kernel command line: BOOT_IMAGE=/boot/vmlinuz-linux-cachyos-lts root=UUID=4916d227-b1c9-4be2-91af-6cc171e8d31e rw loglevel=3 i915.force_probe=!a7a1 xe.force_probe=a7a1
+2026-12-02T11:36:10,701377+07:00 printk: log buffer data + meta data: 131072 + 458752 = 589824 bytes
+2026-12-02T11:36:10,702560+07:00 Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+2026-12-02T11:36:10,703144+07:00 Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+2026-12-02T11:36:10,703256+07:00 software IO TLB: area num 16.
+2026-12-02T11:36:10,712821+07:00 Fallback order for Node 0: 0 
+2026-12-02T11:36:10,712825+07:00 Built 1 zonelists, mobility grouping on.  Total pages: 4103089
+2026-12-02T11:36:10,712826+07:00 Policy zone: Normal
+2026-12-02T11:36:10,713015+07:00 mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+2026-12-02T11:36:10,738205+07:00 SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=12, Nodes=1
+2026-12-02T11:36:10,744827+07:00 ftrace: allocating 55324 entries in 218 pages
+2026-12-02T11:36:10,744829+07:00 ftrace: allocated 218 pages with 5 groups
+2026-12-02T11:36:10,744898+07:00 Dynamic Preempt: full
+2026-12-02T11:36:10,744945+07:00 rcu: Preemptible hierarchical RCU implementation.
+2026-12-02T11:36:10,744946+07:00 rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=12.
+2026-12-02T11:36:10,744947+07:00 rcu: 	RCU priority boosting: priority 1 delay 500 ms.
+2026-12-02T11:36:10,744948+07:00 	Trampoline variant of Tasks RCU enabled.
+2026-12-02T11:36:10,744948+07:00 	Rude variant of Tasks RCU enabled.
+2026-12-02T11:36:10,744948+07:00 	Tracing variant of Tasks RCU enabled.
+2026-12-02T11:36:10,744949+07:00 rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+2026-12-02T11:36:10,744949+07:00 rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=12
+2026-12-02T11:36:10,744957+07:00 RCU Tasks: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=12.
+2026-12-02T11:36:10,744959+07:00 RCU Tasks Rude: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=12.
+2026-12-02T11:36:10,744960+07:00 RCU Tasks Trace: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=12.
+2026-12-02T11:36:10,748920+07:00 NR_IRQS: 524544, nr_irqs: 2152, preallocated irqs: 16
+2026-12-02T11:36:10,749219+07:00 rcu: srcu_init: Setting srcu_struct sizes based on contention.
+2026-12-02T11:36:10,749398+07:00 clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+2026-12-02T11:36:10,749481+07:00 kfence: initialized - using 2097152 bytes for 255 objects at 0x(____ptrval____)-0x(____ptrval____)
+2026-12-02T11:36:10,749516+07:00 Console: colour dummy device 80x25
+2026-12-02T11:36:10,749518+07:00 printk: legacy console [tty0] enabled
+2026-12-02T11:36:10,749551+07:00 ACPI: Core revision 20250807
+2026-12-02T11:36:10,749727+07:00 hpet: HPET dysfunctional in PC10. Force disabled.
+2026-12-02T11:36:10,749803+07:00 APIC: Switch to symmetric I/O mode setup
+2026-12-02T11:36:10,749805+07:00 DMAR: Host address width 39
+2026-12-02T11:36:10,749806+07:00 DMAR: DRHD base: 0x000000fed90000 flags: 0x0
+2026-12-02T11:36:10,749810+07:00 DMAR: dmar0: reg_base_addr fed90000 ver 4:0 cap 1c0000c40660462 ecap 29a00f0505e
+2026-12-02T11:36:10,749812+07:00 DMAR: DRHD base: 0x000000fed91000 flags: 0x1
+2026-12-02T11:36:10,749815+07:00 DMAR: dmar1: reg_base_addr fed91000 ver 5:0 cap d2008c40660462 ecap f050da
+2026-12-02T11:36:10,749817+07:00 DMAR: RMRR base: 0x0000007c000000 end: 0x000000803fffff
+2026-12-02T11:36:10,749819+07:00 DMAR-IR: IOAPIC id 2 under DRHD base  0xfed91000 IOMMU 1
+2026-12-02T11:36:10,749820+07:00 DMAR-IR: HPET id 0 under DRHD base 0xfed91000
+2026-12-02T11:36:10,749821+07:00 DMAR-IR: Queued invalidation will be enabled to support x2apic and Intr-remapping.
+2026-12-02T11:36:10,751419+07:00 DMAR-IR: Enabled IRQ remapping in x2apic mode
+2026-12-02T11:36:10,751421+07:00 x2apic enabled
+2026-12-02T11:36:10,751474+07:00 APIC: Switched APIC routing to: cluster x2apic
+2026-12-02T11:36:10,755971+07:00 clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x25a39079a08, max_idle_ns: 440795310461 ns
+2026-12-02T11:36:10,755985+07:00 Calibrating delay loop (skipped), value calculated using timer frequency.. 5222.40 BogoMIPS (lpj=2611200)
+2026-12-02T11:36:10,756040+07:00 CPU0: Thermal monitoring enabled (TM1)
+2026-12-02T11:36:10,756042+07:00 x86/cpu: User Mode Instruction Prevention (UMIP) activated
+2026-12-02T11:36:10,756164+07:00 CET detected: Indirect Branch Tracking enabled
+2026-12-02T11:36:10,756164+07:00 Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+2026-12-02T11:36:10,756165+07:00 Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+2026-12-02T11:36:10,756170+07:00 process: using mwait in idle threads
+2026-12-02T11:36:10,756171+07:00 mitigations: Enabled attack vectors: user_kernel, user_user, guest_host, guest_guest, SMT mitigations: auto
+2026-12-02T11:36:10,756174+07:00 Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+2026-12-02T11:36:10,756175+07:00 Spectre V2 : Mitigation: Enhanced / Automatic IBRS
+2026-12-02T11:36:10,756176+07:00 Register File Data Sampling: Mitigation: Clear Register File
+2026-12-02T11:36:10,756176+07:00 VMSCAPE: Mitigation: IBPB before exit to userspace
+2026-12-02T11:36:10,756177+07:00 Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+2026-12-02T11:36:10,756178+07:00 Spectre V2 : Spectre v2 / PBRSB-eIBRS: Retire a single CALL on VMEXIT
+2026-12-02T11:36:10,756181+07:00 Spectre V2 : Enabling IBPB for BPF
+2026-12-02T11:36:10,756182+07:00 Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+2026-12-02T11:36:10,756193+07:00 x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+2026-12-02T11:36:10,756194+07:00 x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+2026-12-02T11:36:10,756195+07:00 x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+2026-12-02T11:36:10,756195+07:00 x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+2026-12-02T11:36:10,756196+07:00 x86/fpu: Supporting XSAVE feature 0x800: 'Control-flow User registers'
+2026-12-02T11:36:10,756196+07:00 x86/fpu: Supporting XSAVE feature 0x1000: 'Control-flow Kernel registers (KVM only)'
+2026-12-02T11:36:10,756197+07:00 x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+2026-12-02T11:36:10,756198+07:00 x86/fpu: xstate_offset[9]:  832, xstate_sizes[9]:    8
+2026-12-02T11:36:10,756199+07:00 x86/fpu: xstate_offset[11]:  840, xstate_sizes[11]:   16
+2026-12-02T11:36:10,756200+07:00 x86/fpu: xstate_offset[12]:  856, xstate_sizes[12]:   24
+2026-12-02T11:36:10,756200+07:00 x86/fpu: Enabled xstate features 0x1a07, context size is 880 bytes, using 'compacted' format.
+2026-12-02T11:36:10,756976+07:00 Freeing SMP alternatives memory: 72K
+2026-12-02T11:36:10,756976+07:00 pid_max: default: 32768 minimum: 301
+2026-12-02T11:36:10,756976+07:00 LSM: initializing lsm=capability,landlock,lockdown,yama,bpf
+2026-12-02T11:36:10,756976+07:00 landlock: Up and running.
+2026-12-02T11:36:10,756976+07:00 Yama: becoming mindful.
+2026-12-02T11:36:10,756976+07:00 LSM support for eBPF active
+2026-12-02T11:36:10,756976+07:00 VFS: Disk quotas dquot_6.6.0
+2026-12-02T11:36:10,756976+07:00 VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+2026-12-02T11:36:10,756976+07:00 Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+2026-12-02T11:36:10,756976+07:00 Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+2026-12-02T11:36:10,756976+07:00 smpboot: CPU0: 13th Gen Intel(R) Core(TM) i7-1355U (family: 0x6, model: 0xba, stepping: 0x3)
+2026-12-02T11:36:10,756976+07:00 Performance Events: XSAVE Architectural LBR, PEBS fmt4+-baseline, Alderlake Hybrid events, AnyThread deprecated, 32-deep LBR, full-width counters, Intel PMU driver.
+2026-12-02T11:36:10,756976+07:00 core: cpu_core PMU driver: 
+2026-12-02T11:36:10,756976+07:00 ... version:                   5
+2026-12-02T11:36:10,756976+07:00 ... bit width:                 48
+2026-12-02T11:36:10,756976+07:00 ... generic counters:          8
+2026-12-02T11:36:10,756976+07:00 ... generic bitmap:            00000000000000ff
+2026-12-02T11:36:10,756976+07:00 ... fixed-purpose counters:    4
+2026-12-02T11:36:10,756976+07:00 ... fixed-purpose bitmap:      000000000000000f
+2026-12-02T11:36:10,756976+07:00 ... value mask:                0000ffffffffffff
+2026-12-02T11:36:10,756976+07:00 ... max period:                00007fffffffffff
+2026-12-02T11:36:10,756976+07:00 ... global_ctrl mask:          0001000f000000ff
+2026-12-02T11:36:10,756976+07:00 signal: max sigframe size: 3632
+2026-12-02T11:36:10,756976+07:00 Estimated ratio of average max frequency by base frequency (times 1024): 1851
+2026-12-02T11:36:10,757901+07:00 rcu: Hierarchical SRCU implementation.
+2026-12-02T11:36:10,757902+07:00 rcu: 	Max phase no-delay instances is 400.
+2026-12-02T11:36:10,757935+07:00 Timer migration: 2 hierarchy levels; 8 children per group; 2 crossnode level
+2026-12-02T11:36:10,758462+07:00 NMI watchdog: Enabled. Permanently consumes one hw-PMU counter.
+2026-12-02T11:36:10,758538+07:00 smp: Bringing up secondary CPUs ...
+2026-12-02T11:36:10,758594+07:00 smpboot: x86: Booting SMP configuration:
+2026-12-02T11:36:10,758594+07:00 .... node  #0, CPUs:        #2  #4  #5  #6  #7  #8  #9 #10 #11
+2026-12-02T11:36:10,673199+07:00 core: cpu_atom PMU driver: 
+2026-12-02T11:36:10,673199+07:00 ... version:                   5
+2026-12-02T11:36:10,673199+07:00 ... bit width:                 48
+2026-12-02T11:36:10,673199+07:00 ... generic counters:          6
+2026-12-02T11:36:10,673199+07:00 ... generic bitmap:            000000000000003f
+2026-12-02T11:36:10,673199+07:00 ... fixed-purpose counters:    3
+2026-12-02T11:36:10,673199+07:00 ... fixed-purpose bitmap:      0000000000000007
+2026-12-02T11:36:10,673199+07:00 ... value mask:                0000ffffffffffff
+2026-12-02T11:36:10,673199+07:00 ... max period:                00007fffffffffff
+2026-12-02T11:36:10,673199+07:00 ... global_ctrl mask:          000000070000003f
+2026-12-02T11:36:10,763042+07:00   #1  #3
+2026-12-02T11:36:10,765040+07:00 smp: Brought up 1 node, 12 CPUs
+2026-12-02T11:36:10,765040+07:00 smpboot: Total of 12 processors activated (62668.80 BogoMIPS)
+2026-12-02T11:36:10,766069+07:00 Memory: 15865344K/16412356K available (24660K kernel code, 2961K rwdata, 16260K rodata, 4936K init, 5220K bss, 523500K reserved, 0K cma-reserved)
+2026-12-02T11:36:10,766071+07:00 le9 Unofficial (le9uo) working set protection 1.15a by Masahito Suzuki (forked from hakavlad's original le9 patch)
+2026-12-02T11:36:10,766379+07:00 devtmpfs: initialized
+2026-12-02T11:36:10,766379+07:00 x86/mm: Memory block size: 128MB
+2026-12-02T11:36:10,767322+07:00 ACPI: PM: Registering ACPI NVS region [mem 0x6d23b000-0x6d31bfff] (921600 bytes)
+2026-12-02T11:36:10,767322+07:00 posixtimers hash table entries: 8192 (order: 5, 131072 bytes, linear)
+2026-12-02T11:36:10,767322+07:00 futex hash table entries: 4096 (262144 bytes on 1 NUMA nodes, total 256 KiB, linear).
+2026-12-02T11:36:10,767322+07:00 pinctrl core: initialized pinctrl subsystem
+2026-12-02T11:36:10,767322+07:00 PM: RTC time: 04:36:11, date: 2026-12-02
+2026-12-02T11:36:10,768087+07:00 NET: Registered PF_NETLINK/PF_ROUTE protocol family
+2026-12-02T11:36:10,768286+07:00 DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+2026-12-02T11:36:10,768425+07:00 DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+2026-12-02T11:36:10,768583+07:00 DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+2026-12-02T11:36:10,768588+07:00 audit: initializing netlink subsys (disabled)
+2026-12-02T11:36:10,768595+07:00 audit: type=2000 audit(1796186171.012:1): state=initialized audit_enabled=0 res=1
+2026-12-02T11:36:10,768595+07:00 thermal_sys: Registered thermal governor 'fair_share'
+2026-12-02T11:36:10,768595+07:00 thermal_sys: Registered thermal governor 'bang_bang'
+2026-12-02T11:36:10,768595+07:00 thermal_sys: Registered thermal governor 'step_wise'
+2026-12-02T11:36:10,768595+07:00 thermal_sys: Registered thermal governor 'user_space'
+2026-12-02T11:36:10,768595+07:00 thermal_sys: Registered thermal governor 'power_allocator'
+2026-12-02T11:36:10,768595+07:00 cpuidle: using governor ladder
+2026-12-02T11:36:10,768595+07:00 cpuidle: using governor menu
+2026-12-02T11:36:10,770035+07:00 efi: Freeing EFI boot services memory: 54944K
+2026-12-02T11:36:10,770037+07:00 ACPI FADT declares the system doesn't support PCIe ASPM, so disable it
+2026-12-02T11:36:10,770042+07:00 acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+2026-12-02T11:36:10,770151+07:00 PCI: ECAM [mem 0xc0000000-0xcfffffff] (base 0xc0000000) for domain 0000 [bus 00-ff]
+2026-12-02T11:36:10,770164+07:00 PCI: Using configuration type 1 for base access
+2026-12-02T11:36:10,770238+07:00 kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+2026-12-02T11:36:10,773203+07:00 HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+2026-12-02T11:36:10,773206+07:00 HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+2026-12-02T11:36:10,773207+07:00 HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+2026-12-02T11:36:10,773208+07:00 HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+2026-12-02T11:36:10,774402+07:00 raid6: skipped pq benchmark and selected avx2x4
+2026-12-02T11:36:10,774405+07:00 raid6: using avx2x2 recovery algorithm
+2026-12-02T11:36:10,774481+07:00 ACPI: Added _OSI(Module Device)
+2026-12-02T11:36:10,774483+07:00 ACPI: Added _OSI(Processor Device)
+2026-12-02T11:36:10,774484+07:00 ACPI: Added _OSI(Processor Aggregator Device)
+2026-12-02T11:36:10,908123+07:00 ACPI: 14 ACPI AML tables successfully acquired and loaded
+2026-12-02T11:36:10,922634+07:00 ACPI: Dynamic OEM Table Load:
+2026-12-02T11:36:10,922643+07:00 ACPI: SSDT 0xFFFF88E5C130F800 000394 (v02 PmRef  Cpu0Cst  00003001 INTL 20200717)
+2026-12-02T11:36:10,923854+07:00 ACPI: Dynamic OEM Table Load:
+2026-12-02T11:36:10,923860+07:00 ACPI: SSDT 0xFFFF88E5C1302000 000605 (v02 PmRef  Cpu0Ist  00003000 INTL 20200717)
+2026-12-02T11:36:10,925074+07:00 ACPI: Dynamic OEM Table Load:
+2026-12-02T11:36:10,925079+07:00 ACPI: SSDT 0xFFFF88E5C1EB9800 0001AB (v02 PmRef  Cpu0Psd  00003000 INTL 20200717)
+2026-12-02T11:36:10,926183+07:00 ACPI: Dynamic OEM Table Load:
+2026-12-02T11:36:10,926188+07:00 ACPI: SSDT 0xFFFF88E5C1303800 0004B5 (v02 PmRef  Cpu0Hwp  00003000 INTL 20200717)
+2026-12-02T11:36:10,927730+07:00 ACPI: Dynamic OEM Table Load:
+2026-12-02T11:36:10,927736+07:00 ACPI: SSDT 0xFFFF88E5C12F2000 001BAF (v02 PmRef  ApIst    00003000 INTL 20200717)
+2026-12-02T11:36:10,929578+07:00 ACPI: Dynamic OEM Table Load:
+2026-12-02T11:36:10,929582+07:00 ACPI: SSDT 0xFFFF88E5C1F28000 001038 (v02 PmRef  ApHwp    00003000 INTL 20200717)
+2026-12-02T11:36:10,931203+07:00 ACPI: Dynamic OEM Table Load:
+2026-12-02T11:36:10,931208+07:00 ACPI: SSDT 0xFFFF88E5C1F2C000 001349 (v02 PmRef  ApPsd    00003000 INTL 20200717)
+2026-12-02T11:36:10,932921+07:00 ACPI: Dynamic OEM Table Load:
+2026-12-02T11:36:10,932926+07:00 ACPI: SSDT 0xFFFF88E5C1F02000 000FBB (v02 PmRef  ApCst    00003000 INTL 20200717)
+2026-12-02T11:36:10,939391+07:00 ACPI: EC: EC started
+2026-12-02T11:36:10,939393+07:00 ACPI: EC: interrupt blocked
+2026-12-02T11:36:10,944306+07:00 ACPI: EC: EC_CMD/EC_SC=0x66, EC_DATA=0x62
+2026-12-02T11:36:10,944309+07:00 ACPI: \_SB_.PC00.LPCB.EC0_: Boot DSDT EC used to handle transactions
+2026-12-02T11:36:10,944310+07:00 ACPI: Interpreter enabled
+2026-12-02T11:36:10,944371+07:00 ACPI: PM: (supports S0 S3 S4 S5)
+2026-12-02T11:36:10,944372+07:00 ACPI: Using IOAPIC for interrupt routing
+2026-12-02T11:36:10,945678+07:00 PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+2026-12-02T11:36:10,945679+07:00 PCI: Ignoring E820 reservations for host bridge windows
+2026-12-02T11:36:10,947094+07:00 ACPI: Enabled 9 GPEs in block 00 to 7F
+2026-12-02T11:36:10,948153+07:00 ACPI: \_SB_.PC00.PEG1.PXP_: New power resource
+2026-12-02T11:36:10,948822+07:00 ACPI: \_SB_.PC00.PEG2.PXP_: New power resource
+2026-12-02T11:36:10,949646+07:00 ACPI: \_SB_.PC00.PEG0.PXP_: New power resource
+2026-12-02T11:36:10,952818+07:00 ACPI: \_SB_.PC00.RP09.PXP_: New power resource
+2026-12-02T11:36:10,960204+07:00 ACPI: \_SB_.PC00.RP06.PXP_: New power resource
+2026-12-02T11:36:10,967914+07:00 ACPI: \_SB_.PC00.XHCI.RHUB.HS10.PRWL: New power resource
+2026-12-02T11:36:10,968681+07:00 ACPI: \_SB_.PC00.PAUD: New power resource
+2026-12-02T11:36:10,972921+07:00 ACPI: \_SB_.PC00.CNVW.WRST: New power resource
+2026-12-02T11:36:10,988152+07:00 ACPI: \PIN_: New power resource
+2026-12-02T11:36:10,988753+07:00 ACPI: PCI Root Bridge [PC00] (domain 0000 [bus 00-fe])
+2026-12-02T11:36:10,988759+07:00 acpi PNP0A08:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+2026-12-02T11:36:10,990682+07:00 acpi PNP0A08:00: _OSC: OS now controls [PCIeHotplug SHPCHotplug PME AER PCIeCapability LTR DPC]
+2026-12-02T11:36:10,990684+07:00 acpi PNP0A08:00: FADT indicates ASPM is unsupported, using BIOS configuration
+2026-12-02T11:36:10,992201+07:00 PCI host bridge to bus 0000:00
+2026-12-02T11:36:10,992204+07:00 pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+2026-12-02T11:36:10,992206+07:00 pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+2026-12-02T11:36:10,992207+07:00 pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+2026-12-02T11:36:10,992208+07:00 pci_bus 0000:00: root bus resource [mem 0x000e8000-0x000effff window]
+2026-12-02T11:36:10,992209+07:00 pci_bus 0000:00: root bus resource [mem 0x80400000-0xbfffffff window]
+2026-12-02T11:36:10,992210+07:00 pci_bus 0000:00: root bus resource [mem 0x4000000000-0x7fffffffff window]
+2026-12-02T11:36:10,992211+07:00 pci_bus 0000:00: root bus resource [bus 00-fe]
+2026-12-02T11:36:10,992744+07:00 pci 0000:00:00.0: [8086:a708] type 00 class 0x060000 conventional PCI endpoint
+2026-12-02T11:36:10,992893+07:00 pci 0000:00:02.0: [8086:a7a1] type 00 class 0x030000 PCIe Root Complex Integrated Endpoint
+2026-12-02T11:36:10,992908+07:00 pci 0000:00:02.0: BAR 0 [mem 0x6000000000-0x6000ffffff 64bit]
+2026-12-02T11:36:10,992911+07:00 pci 0000:00:02.0: BAR 2 [mem 0x4000000000-0x400fffffff 64bit pref]
+2026-12-02T11:36:10,992912+07:00 pci 0000:00:02.0: BAR 4 [io  0x4000-0x403f]
+2026-12-02T11:36:10,992923+07:00 pci 0000:00:02.0: DMAR: Skip IOMMU disabling for graphics
+2026-12-02T11:36:10,992925+07:00 pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+2026-12-02T11:36:10,992954+07:00 pci 0000:00:02.0: VF BAR 0 [mem 0x00000000-0x00ffffff 64bit]
+2026-12-02T11:36:10,992955+07:00 pci 0000:00:02.0: VF BAR 0 [mem 0x00000000-0x06ffffff 64bit]: contains BAR 0 for 7 VFs
+2026-12-02T11:36:10,992957+07:00 pci 0000:00:02.0: VF BAR 2 [mem 0x00000000-0x1fffffff 64bit pref]
+2026-12-02T11:36:10,992958+07:00 pci 0000:00:02.0: VF BAR 2 [mem 0x00000000-0xdfffffff 64bit pref]: contains BAR 2 for 7 VFs
+2026-12-02T11:36:10,993108+07:00 pci 0000:00:04.0: [8086:a71d] type 00 class 0x118000 conventional PCI endpoint
+2026-12-02T11:36:10,993137+07:00 pci 0000:00:04.0: BAR 0 [mem 0x6001100000-0x600111ffff 64bit]
+2026-12-02T11:36:10,993482+07:00 pci 0000:00:06.0: [8086:a74d] type 01 class 0x060400 PCIe Root Port
+2026-12-02T11:36:10,993526+07:00 pci 0000:00:06.0: PCI bridge to [bus 01]
+2026-12-02T11:36:10,993559+07:00 pci 0000:00:06.0:   bridge window [mem 0x80500000-0x805fffff]
+2026-12-02T11:36:10,993676+07:00 pci 0000:00:06.0: PME# supported from D0 D3hot D3cold
+2026-12-02T11:36:10,993759+07:00 pci 0000:00:06.0: PTM enabled (root), 4ns granularity
+2026-12-02T11:36:10,994437+07:00 pci 0000:00:08.0: [8086:a74f] type 00 class 0x088000 conventional PCI endpoint
+2026-12-02T11:36:10,994454+07:00 pci 0000:00:08.0: BAR 0 [mem 0x600113d000-0x600113dfff 64bit]
+2026-12-02T11:36:10,994579+07:00 pci 0000:00:14.0: [8086:51ed] type 00 class 0x0c0330 conventional PCI endpoint
+2026-12-02T11:36:10,994626+07:00 pci 0000:00:14.0: BAR 0 [mem 0x6001120000-0x600112ffff 64bit]
+2026-12-02T11:36:10,994678+07:00 pci 0000:00:14.0: PME# supported from D3hot D3cold
+2026-12-02T11:36:10,995443+07:00 pci 0000:00:14.2: [8086:51ef] type 00 class 0x050000 conventional PCI endpoint
+2026-12-02T11:36:10,995493+07:00 pci 0000:00:14.2: BAR 0 [mem 0x6001134000-0x6001137fff 64bit]
+2026-12-02T11:36:10,995497+07:00 pci 0000:00:14.2: BAR 2 [mem 0x600113c000-0x600113cfff 64bit]
+2026-12-02T11:36:10,995687+07:00 pci 0000:00:15.0: [8086:51e8] type 00 class 0x0c8000 conventional PCI endpoint
+2026-12-02T11:36:10,995796+07:00 pci 0000:00:15.0: BAR 0 [mem 0x00000000-0x00000fff 64bit]
+2026-12-02T11:36:11,006289+07:00 pci 0000:00:15.1: [8086:51e9] type 00 class 0x0c8000 conventional PCI endpoint
+2026-12-02T11:36:11,006370+07:00 pci 0000:00:15.1: BAR 0 [mem 0x00000000-0x00000fff 64bit]
+2026-12-02T11:36:11,016304+07:00 pci 0000:00:16.0: [8086:51e0] type 00 class 0x078000 conventional PCI endpoint
+2026-12-02T11:36:11,016360+07:00 pci 0000:00:16.0: BAR 0 [mem 0x6001139000-0x6001139fff 64bit]
+2026-12-02T11:36:11,016421+07:00 pci 0000:00:16.0: PME# supported from D3hot
+2026-12-02T11:36:11,017069+07:00 pci 0000:00:1c.0: [8086:51bf] type 01 class 0x060400 PCIe Root Port
+2026-12-02T11:36:11,017093+07:00 pci 0000:00:1c.0: PCI bridge to [bus 02]
+2026-12-02T11:36:11,017097+07:00 pci 0000:00:1c.0:   bridge window [io  0x3000-0x3fff]
+2026-12-02T11:36:11,017100+07:00 pci 0000:00:1c.0:   bridge window [mem 0x80400000-0x804fffff]
+2026-12-02T11:36:11,017137+07:00 pci 0000:00:1c.0: removing 2.5GT/s downstream link speed restriction
+2026-12-02T11:36:11,017192+07:00 pci 0000:00:1c.0: PME# supported from D0 D3hot D3cold
+2026-12-02T11:36:11,017228+07:00 pci 0000:00:1c.0: PTM enabled (root), 4ns granularity
+2026-12-02T11:36:11,017885+07:00 pci 0000:00:1f.0: [8086:519d] type 00 class 0x060100 conventional PCI endpoint
+2026-12-02T11:36:11,018245+07:00 pci 0000:00:1f.3: [8086:51ca] type 00 class 0x040100 conventional PCI endpoint
+2026-12-02T11:36:11,018347+07:00 pci 0000:00:1f.3: BAR 0 [mem 0x6001130000-0x6001133fff 64bit]
+2026-12-02T11:36:11,018359+07:00 pci 0000:00:1f.3: BAR 4 [mem 0x6001000000-0x60010fffff 64bit]
+2026-12-02T11:36:11,018456+07:00 pci 0000:00:1f.3: PME# supported from D3hot D3cold
+2026-12-02T11:36:11,018561+07:00 pci 0000:00:1f.4: [8086:51a3] type 00 class 0x0c0500 conventional PCI endpoint
+2026-12-02T11:36:11,018612+07:00 pci 0000:00:1f.4: BAR 0 [mem 0x6001138000-0x60011380ff 64bit]
+2026-12-02T11:36:11,018619+07:00 pci 0000:00:1f.4: BAR 4 [io  0xefa0-0xefbf]
+2026-12-02T11:36:11,018881+07:00 pci 0000:00:1f.5: [8086:51a4] type 00 class 0x0c8000 conventional PCI endpoint
+2026-12-02T11:36:11,018935+07:00 pci 0000:00:1f.5: BAR 0 [mem 0xfe010000-0xfe010fff]
+2026-12-02T11:36:11,019854+07:00 pci 0000:01:00.0: [144d:a80b] type 00 class 0x010802 PCIe Endpoint
+2026-12-02T11:36:11,019880+07:00 pci 0000:01:00.0: BAR 0 [mem 0x80500000-0x80503fff 64bit]
+2026-12-02T11:36:11,019940+07:00 pci 0000:01:00.0: PME# supported from D0 D3hot
+2026-12-02T11:36:11,021005+07:00 pci 0000:00:06.0: PCI bridge to [bus 01]
+2026-12-02T11:36:11,021089+07:00 pci 0000:02:00.0: [10ec:b852] type 00 class 0x028000 PCIe Endpoint
+2026-12-02T11:36:11,021163+07:00 pci 0000:02:00.0: BAR 0 [io  0x3000-0x30ff]
+2026-12-02T11:36:11,021171+07:00 pci 0000:02:00.0: BAR 2 [mem 0x80400000-0x804fffff 64bit]
+2026-12-02T11:36:11,021312+07:00 pci 0000:02:00.0: PME# supported from D0 D3hot D3cold
+2026-12-02T11:36:11,021622+07:00 pci 0000:00:1c.0: PCI bridge to [bus 02]
+2026-12-02T11:36:11,026440+07:00 ACPI: PCI: Interrupt link LNKA configured for IRQ 0
+2026-12-02T11:36:11,026553+07:00 ACPI: PCI: Interrupt link LNKB configured for IRQ 1
+2026-12-02T11:36:11,026664+07:00 ACPI: PCI: Interrupt link LNKC configured for IRQ 0
+2026-12-02T11:36:11,026774+07:00 ACPI: PCI: Interrupt link LNKD configured for IRQ 0
+2026-12-02T11:36:11,026883+07:00 ACPI: PCI: Interrupt link LNKE configured for IRQ 0
+2026-12-02T11:36:11,026995+07:00 ACPI: PCI: Interrupt link LNKF configured for IRQ 0
+2026-12-02T11:36:11,027108+07:00 ACPI: PCI: Interrupt link LNKG configured for IRQ 0
+2026-12-02T11:36:11,027228+07:00 ACPI: PCI: Interrupt link LNKH configured for IRQ 0
+2026-12-02T11:36:11,368524+07:00 Low-power S0 idle used by default for system suspend
+2026-12-02T11:36:11,376073+07:00 ACPI: EC: interrupt unblocked
+2026-12-02T11:36:11,376074+07:00 ACPI: EC: event unblocked
+2026-12-02T11:36:11,376098+07:00 ACPI: EC: EC_CMD/EC_SC=0x66, EC_DATA=0x62
+2026-12-02T11:36:11,376099+07:00 ACPI: EC: GPE=0x6e
+2026-12-02T11:36:11,376100+07:00 ACPI: \_SB_.PC00.LPCB.EC0_: Boot DSDT EC initialization complete
+2026-12-02T11:36:11,376101+07:00 ACPI: \_SB_.PC00.LPCB.EC0_: EC: Used to handle transactions and events
+2026-12-02T11:36:11,376184+07:00 iommu: Default domain type: Translated
+2026-12-02T11:36:11,376184+07:00 iommu: DMA domain TLB invalidation policy: lazy mode
+2026-12-02T11:36:11,376184+07:00 SCSI subsystem initialized
+2026-12-02T11:36:11,376184+07:00 libata version 3.00 loaded.
+2026-12-02T11:36:11,376184+07:00 ACPI: bus type USB registered
+2026-12-02T11:36:11,376184+07:00 usbcore: registered new interface driver usbfs
+2026-12-02T11:36:11,376184+07:00 usbcore: registered new interface driver hub
+2026-12-02T11:36:11,376184+07:00 usbcore: registered new device driver usb
+2026-12-02T11:36:11,376184+07:00 EDAC MC: Ver: 3.0.0
+2026-12-02T11:36:11,377073+07:00 efivars: Registered efivars operations
+2026-12-02T11:36:11,377167+07:00 NetLabel: Initializing
+2026-12-02T11:36:11,377168+07:00 NetLabel:  domain hash size = 128
+2026-12-02T11:36:11,377168+07:00 NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+2026-12-02T11:36:11,377180+07:00 NetLabel:  unlabeled traffic allowed by default
+2026-12-02T11:36:11,377183+07:00 mctp: management component transport protocol core
+2026-12-02T11:36:11,377184+07:00 NET: Registered PF_MCTP protocol family
+2026-12-02T11:36:11,377192+07:00 PCI: Using ACPI for IRQ routing
+2026-12-02T11:36:11,400559+07:00 PCI: pci_cache_line_size set to 64 bytes
+2026-12-02T11:36:11,402007+07:00 pci 0000:00:1f.5: BAR 0 [mem 0xfe010000-0xfe010fff]: can't claim; no compatible bridge window
+2026-12-02T11:36:11,402870+07:00 e820: reserve RAM buffer [mem 0x0009e000-0x0009ffff]
+2026-12-02T11:36:11,402872+07:00 e820: reserve RAM buffer [mem 0x669f6000-0x67ffffff]
+2026-12-02T11:36:11,402873+07:00 e820: reserve RAM buffer [mem 0x669f9000-0x67ffffff]
+2026-12-02T11:36:11,402874+07:00 e820: reserve RAM buffer [mem 0x6a012000-0x6bffffff]
+2026-12-02T11:36:11,402874+07:00 e820: reserve RAM buffer [mem 0x72f00000-0x73ffffff]
+2026-12-02T11:36:11,402875+07:00 e820: reserve RAM buffer [mem 0x47fc00000-0x47fffffff]
+2026-12-02T11:36:11,403001+07:00 pci 0000:00:02.0: vgaarb: setting as boot VGA device
+2026-12-02T11:36:11,403001+07:00 pci 0000:00:02.0: vgaarb: bridge control possible
+2026-12-02T11:36:11,403001+07:00 pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+2026-12-02T11:36:11,403001+07:00 vgaarb: loaded
+2026-12-02T11:36:11,403153+07:00 Monitor-Mwait will be used to enter C-1 state
+2026-12-02T11:36:11,403154+07:00 Monitor-Mwait will be used to enter C-2 state
+2026-12-02T11:36:11,403154+07:00 Monitor-Mwait will be used to enter C-3 state
+2026-12-02T11:36:11,403219+07:00 clocksource: Switched to clocksource tsc-early
+2026-12-02T11:36:11,403497+07:00 pnp: PnP ACPI init
+2026-12-02T11:36:11,404515+07:00 system 00:00: [io  0x0680-0x069f] has been reserved
+2026-12-02T11:36:11,404518+07:00 system 00:00: [io  0x164e-0x164f] has been reserved
+2026-12-02T11:36:11,404645+07:00 system 00:01: [io  0x1854-0x1857] has been reserved
+2026-12-02T11:36:11,405362+07:00 pnp 00:03: disabling [mem 0xc0000000-0xcfffffff] because it overlaps 0000:00:02.0 BAR 9 [mem 0x00000000-0xdfffffff 64bit pref]
+2026-12-02T11:36:11,405382+07:00 system 00:03: [mem 0xfedc0000-0xfedc7fff] has been reserved
+2026-12-02T11:36:11,405384+07:00 system 00:03: [mem 0xfeda0000-0xfeda0fff] has been reserved
+2026-12-02T11:36:11,405385+07:00 system 00:03: [mem 0xfeda1000-0xfeda1fff] has been reserved
+2026-12-02T11:36:11,405386+07:00 system 00:03: [mem 0xfed20000-0xfed7ffff] could not be reserved
+2026-12-02T11:36:11,405388+07:00 system 00:03: [mem 0xfed90000-0xfed93fff] could not be reserved
+2026-12-02T11:36:11,405389+07:00 system 00:03: [mem 0xfed45000-0xfed8ffff] could not be reserved
+2026-12-02T11:36:11,405390+07:00 system 00:03: [mem 0xfee00000-0xfeefffff] could not be reserved
+2026-12-02T11:36:11,406243+07:00 system 00:04: [io  0x2000-0x20fe] has been reserved
+2026-12-02T11:36:11,406723+07:00 system 00:05: [mem 0xfe03e008-0xfe03efff] has been reserved
+2026-12-02T11:36:11,406725+07:00 system 00:05: [mem 0xfe03f000-0xfe03ffff] has been reserved
+2026-12-02T11:36:11,407766+07:00 pnp: PnP ACPI: found 6 devices
+2026-12-02T11:36:11,413159+07:00 clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+2026-12-02T11:36:11,413206+07:00 NET: Registered PF_INET protocol family
+2026-12-02T11:36:11,413390+07:00 IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+2026-12-02T11:36:11,425162+07:00 tcp_listen_portaddr_hash hash table entries: 8192 (order: 5, 131072 bytes, linear)
+2026-12-02T11:36:11,425185+07:00 Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+2026-12-02T11:36:11,425263+07:00 TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+2026-12-02T11:36:11,425526+07:00 TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+2026-12-02T11:36:11,425616+07:00 TCP: Hash tables configured (established 131072 bind 65536)
+2026-12-02T11:36:11,425687+07:00 MPTCP token hash table entries: 16384 (order: 7, 393216 bytes, linear)
+2026-12-02T11:36:11,425733+07:00 UDP hash table entries: 8192 (order: 7, 524288 bytes, linear)
+2026-12-02T11:36:11,425804+07:00 UDP-Lite hash table entries: 8192 (order: 7, 524288 bytes, linear)
+2026-12-02T11:36:11,425873+07:00 NET: Registered PF_UNIX/PF_LOCAL protocol family
+2026-12-02T11:36:11,425880+07:00 NET: Registered PF_XDP protocol family
+2026-12-02T11:36:11,425894+07:00 pci 0000:00:02.0: VF BAR 2 [mem 0x4020000000-0x40ffffffff 64bit pref]: assigned
+2026-12-02T11:36:11,425899+07:00 pci 0000:00:02.0: VF BAR 0 [mem 0x4010000000-0x4016ffffff 64bit]: assigned
+2026-12-02T11:36:11,425902+07:00 pci 0000:00:15.0: BAR 0 [mem 0x4017000000-0x4017000fff 64bit]: assigned
+2026-12-02T11:36:11,425920+07:00 pci 0000:00:15.1: BAR 0 [mem 0x4017001000-0x4017001fff 64bit]: assigned
+2026-12-02T11:36:11,425933+07:00 pci 0000:00:1f.5: BAR 0 [mem 0x80600000-0x80600fff]: assigned
+2026-12-02T11:36:11,425945+07:00 pci 0000:00:06.0: PCI bridge to [bus 01]
+2026-12-02T11:36:11,425970+07:00 pci 0000:00:06.0:   bridge window [mem 0x80500000-0x805fffff]
+2026-12-02T11:36:11,426004+07:00 pci 0000:00:1c.0: PCI bridge to [bus 02]
+2026-12-02T11:36:11,426007+07:00 pci 0000:00:1c.0:   bridge window [io  0x3000-0x3fff]
+2026-12-02T11:36:11,426011+07:00 pci 0000:00:1c.0:   bridge window [mem 0x80400000-0x804fffff]
+2026-12-02T11:36:11,426018+07:00 pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+2026-12-02T11:36:11,426019+07:00 pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+2026-12-02T11:36:11,426020+07:00 pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+2026-12-02T11:36:11,426021+07:00 pci_bus 0000:00: resource 7 [mem 0x000e8000-0x000effff window]
+2026-12-02T11:36:11,426022+07:00 pci_bus 0000:00: resource 8 [mem 0x80400000-0xbfffffff window]
+2026-12-02T11:36:11,426023+07:00 pci_bus 0000:00: resource 9 [mem 0x4000000000-0x7fffffffff window]
+2026-12-02T11:36:11,426024+07:00 pci_bus 0000:01: resource 1 [mem 0x80500000-0x805fffff]
+2026-12-02T11:36:11,426025+07:00 pci_bus 0000:02: resource 0 [io  0x3000-0x3fff]
+2026-12-02T11:36:11,426026+07:00 pci_bus 0000:02: resource 1 [mem 0x80400000-0x804fffff]
+2026-12-02T11:36:11,427355+07:00 PCI: CLS 64 bytes, default 64
+2026-12-02T11:36:11,427391+07:00 PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+2026-12-02T11:36:11,427392+07:00 software IO TLB: mapped [mem 0x0000000059443000-0x000000005d443000] (64MB)
+2026-12-02T11:36:11,427430+07:00 clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x25a39079a08, max_idle_ns: 440795310461 ns
+2026-12-02T11:36:11,427472+07:00 clocksource: Switched to clocksource tsc
+2026-12-02T11:36:11,427494+07:00 Trying to unpack rootfs image as initramfs...
+2026-12-02T11:36:11,427502+07:00 platform rtc_cmos: registered platform RTC device (no PNP device found)
+2026-12-02T11:36:11,449697+07:00 Initialise system trusted keyrings
+2026-12-02T11:36:11,449710+07:00 Key type blacklist registered
+2026-12-02T11:36:11,449802+07:00 workingset: timestamp_bits=36 max_order=22 bucket_order=0
+2026-12-02T11:36:11,449978+07:00 fuse: init (API version 7.45)
+2026-12-02T11:36:11,450050+07:00 integrity: Platform Keyring initialized
+2026-12-02T11:36:11,450052+07:00 integrity: Machine keyring initialized
+2026-12-02T11:36:11,456194+07:00 xor: automatically using best checksumming function   avx       
+2026-12-02T11:36:11,456196+07:00 Key type asymmetric registered
+2026-12-02T11:36:11,456197+07:00 Asymmetric key parser 'x509' registered
+2026-12-02T11:36:11,456214+07:00 Block layer SCSI generic (bsg) driver version 0.4 loaded (major 245)
+2026-12-02T11:36:11,456265+07:00 io scheduler mq-deadline registered
+2026-12-02T11:36:11,456267+07:00 io scheduler kyber registered
+2026-12-02T11:36:11,456267+07:00 Adaptive Deadline I/O Scheduler 3.1.9 by Masahito Suzuki
+2026-12-02T11:36:11,456268+07:00 io scheduler adios registered
+2026-12-02T11:36:11,456276+07:00 io scheduler bfq registered
+2026-12-02T11:36:11,456435+07:00 ledtrig-cpu: registered to indicate activity on CPUs
+2026-12-02T11:36:11,456896+07:00 pcieport 0000:00:06.0: PME: Signaling with IRQ 120
+2026-12-02T11:36:11,457012+07:00 pcieport 0000:00:06.0: AER: enabled with IRQ 120
+2026-12-02T11:36:11,457245+07:00 pcieport 0000:00:1c.0: PME: Signaling with IRQ 121
+2026-12-02T11:36:11,457289+07:00 pcieport 0000:00:1c.0: AER: enabled with IRQ 121
+2026-12-02T11:36:11,458129+07:00 ACPI: AC: AC Adapter [ADP1] (on-line)
+2026-12-02T11:36:11,458168+07:00 input: Lid Switch as /devices/platform/PNP0C0D:00/input/input0
+2026-12-02T11:36:11,458180+07:00 ACPI: button: Lid Switch [LID0]
+2026-12-02T11:36:11,458209+07:00 input: Power Button as /devices/platform/PNP0C0C:00/input/input1
+2026-12-02T11:36:11,458225+07:00 ACPI: button: Power Button [PWRB]
+2026-12-02T11:36:11,458246+07:00 input: Power Button as /devices/platform/LNXPWRBN:00/input/input2
+2026-12-02T11:36:11,458267+07:00 ACPI: button: Power Button [PWRF]
+2026-12-02T11:36:11,461951+07:00 ACPI: thermal: [Firmware Bug]: Invalid critical threshold (-274000)
+2026-12-02T11:36:11,463552+07:00 thermal LNXTHERM:00: registered as thermal_zone0
+2026-12-02T11:36:11,463554+07:00 ACPI: thermal: Thermal Zone [TZ01] (58 C)
+2026-12-02T11:36:11,463709+07:00 Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+2026-12-02T11:36:11,464943+07:00 hpet_acpi_add: no address or irqs in _CRS
+2026-12-02T11:36:11,464977+07:00 Non-volatile memory driver v1.3
+2026-12-02T11:36:11,464978+07:00 Linux agpgart interface v0.103
+2026-12-02T11:36:11,491245+07:00 ACPI: battery: Slot [BAT0] (battery present)
+2026-12-02T11:36:11,501425+07:00 ACPI: bus type drm_connector registered
+2026-12-02T11:36:11,501743+07:00 xhci_hcd 0000:00:14.0: xHCI Host Controller
+2026-12-02T11:36:11,501747+07:00 xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 1
+2026-12-02T11:36:11,502845+07:00 xhci_hcd 0000:00:14.0: hcc params 0x20007fc1 hci version 0x120 quirks 0x0000100200009810
+2026-12-02T11:36:11,503112+07:00 xhci_hcd 0000:00:14.0: xHCI Host Controller
+2026-12-02T11:36:11,503113+07:00 xhci_hcd 0000:00:14.0: new USB bus registered, assigned bus number 2
+2026-12-02T11:36:11,503114+07:00 xhci_hcd 0000:00:14.0: Host supports USB 3.1 Enhanced SuperSpeed
+2026-12-02T11:36:11,503136+07:00 usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 6.18
+2026-12-02T11:36:11,503138+07:00 usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+2026-12-02T11:36:11,503138+07:00 usb usb1: Product: xHCI Host Controller
+2026-12-02T11:36:11,503139+07:00 usb usb1: Manufacturer: Linux 6.18.65-1-cachyos-lts xhci-hcd
+2026-12-02T11:36:11,503139+07:00 usb usb1: SerialNumber: 0000:00:14.0
+2026-12-02T11:36:11,503257+07:00 hub 1-0:1.0: USB hub found
+2026-12-02T11:36:11,503279+07:00 hub 1-0:1.0: 12 ports detected
+2026-12-02T11:36:11,504140+07:00 usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 6.18
+2026-12-02T11:36:11,504141+07:00 usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+2026-12-02T11:36:11,504142+07:00 usb usb2: Product: xHCI Host Controller
+2026-12-02T11:36:11,504142+07:00 usb usb2: Manufacturer: Linux 6.18.65-1-cachyos-lts xhci-hcd
+2026-12-02T11:36:11,504143+07:00 usb usb2: SerialNumber: 0000:00:14.0
+2026-12-02T11:36:11,504178+07:00 hub 2-0:1.0: USB hub found
+2026-12-02T11:36:11,504190+07:00 hub 2-0:1.0: 4 ports detected
+2026-12-02T11:36:11,504547+07:00 usb: port power management may be unreliable
+2026-12-02T11:36:11,504608+07:00 usbcore: registered new interface driver usbserial_generic
+2026-12-02T11:36:11,504610+07:00 usbserial: USB Serial support registered for generic
+2026-12-02T11:36:11,504630+07:00 i8042: PNP: PS/2 Controller [PNP0303:PS2K] at 0x60,0x64 irq 1
+2026-12-02T11:36:11,504631+07:00 i8042: PNP: PS/2 appears to have AUX port disabled, if this is incorrect please boot with i8042.nopnp
+2026-12-02T11:36:11,505466+07:00 serio: i8042 KBD port at 0x60,0x64 irq 1
+2026-12-02T11:36:11,505563+07:00 rtc_cmos rtc_cmos: RTC can wake from S4
+2026-12-02T11:36:11,506400+07:00 rtc_cmos rtc_cmos: registered as rtc0
+2026-12-02T11:36:11,506581+07:00 rtc_cmos rtc_cmos: setting system clock to 2026-12-02T04:36:11 UTC (1796186171)
+2026-12-02T11:36:11,506605+07:00 rtc_cmos rtc_cmos: alarms up to one month, y3k, 114 bytes nvram
+2026-12-02T11:36:11,506749+07:00 intel_pstate: Intel P-state driver initializing
+2026-12-02T11:36:11,507070+07:00 intel_pstate: HWP enabled
+2026-12-02T11:36:11,507226+07:00 simple-framebuffer simple-framebuffer.0: [drm] Registered 1 planes with drm panic
+2026-12-02T11:36:11,507228+07:00 [drm] Initialized simpledrm 1.0.0 for simple-framebuffer.0 on minor 0
+2026-12-02T11:36:11,508407+07:00 fbcon: Deferring console take-over
+2026-12-02T11:36:11,508409+07:00 simple-framebuffer simple-framebuffer.0: [drm] fb0: simpledrmdrmfb frame buffer device
+2026-12-02T11:36:11,508439+07:00 hid: raw HID events driver (C) Jiri Kosina
+2026-12-02T11:36:11,508453+07:00 usbcore: registered new interface driver usbhid
+2026-12-02T11:36:11,508453+07:00 usbhid: USB HID core driver
+2026-12-02T11:36:11,508505+07:00 drop_monitor: Initializing network drop monitor service
+2026-12-02T11:36:11,508568+07:00 NET: Registered PF_INET6 protocol family
+2026-12-02T11:36:11,508735+07:00 Segment Routing with IPv6
+2026-12-02T11:36:11,508736+07:00 RPL Segment Routing with IPv6
+2026-12-02T11:36:11,508738+07:00 In-situ OAM (IOAM) with IPv6
+2026-12-02T11:36:11,508754+07:00 NET: Registered PF_PACKET protocol family
+2026-12-02T11:36:11,510456+07:00 ENERGY_PERF_BIAS: Set to 'normal', was 'performance'
+2026-12-02T11:36:11,512223+07:00 microcode: Current revision: 0x00006136
+2026-12-02T11:36:11,512227+07:00 microcode: Updated early from: 0x00006134
+2026-12-02T11:36:11,512651+07:00 IPI shorthand broadcast: enabled
+2026-12-02T11:36:11,514010+07:00 sched_clock: Marking stable (841000819, 6579025)->(873309118, -25729274)
+2026-12-02T11:36:11,514508+07:00 registered taskstats version 1
+2026-12-02T11:36:11,515459+07:00 Loading compiled-in X.509 certificates
+2026-12-02T11:36:11,516449+07:00 Freeing initrd memory: 49728K
+2026-12-02T11:36:11,521475+07:00 Loaded X.509 cert 'Build time autogenerated kernel key: ec7c48460cf2df325ea6dbde25d7eb6a3290f337'
+2026-12-02T11:36:11,523338+07:00 zswap: loaded using pool zstd
+2026-12-02T11:36:11,523422+07:00 Demotion targets for Node 0: null
+2026-12-02T11:36:11,523567+07:00 Key type .fscrypt registered
+2026-12-02T11:36:11,523569+07:00 Key type fscrypt-provisioning registered
+2026-12-02T11:36:11,523762+07:00 Btrfs loaded, zoned=yes, fsverity=yes
+2026-12-02T11:36:11,523786+07:00 Key type big_key registered
+2026-12-02T11:36:11,524349+07:00 PM:   Magic number: 6:190:615
+2026-12-02T11:36:11,525631+07:00 RAS: Correctable Errors collector initialized.
+2026-12-02T11:36:11,531592+07:00 clk: Disabling unused clocks
+2026-12-02T11:36:11,531595+07:00 PM: genpd: Disabling unused power domains
+2026-12-02T11:36:11,538149+07:00 Freeing unused decrypted memory: 2028K
+2026-12-02T11:36:11,538828+07:00 Freeing unused kernel image (initmem) memory: 4936K
+2026-12-02T11:36:11,538846+07:00 Write protecting the kernel read-only data: 43008k
+2026-12-02T11:36:11,539683+07:00 Freeing unused kernel image (text/rodata gap) memory: 1960K
+2026-12-02T11:36:11,539798+07:00 Freeing unused kernel image (rodata/data gap) memory: 124K
+2026-12-02T11:36:11,545034+07:00 x86/mm: Checked W+X mappings: passed, no W+X pages found.
+2026-12-02T11:36:11,545038+07:00 rodata_test: all tests were successful
+2026-12-02T11:36:11,545041+07:00 Run /init as init process
+2026-12-02T11:36:11,545042+07:00   with arguments:
+2026-12-02T11:36:11,545043+07:00     /init
+2026-12-02T11:36:11,545043+07:00   with environment:
+2026-12-02T11:36:11,545043+07:00     HOME=/
+2026-12-02T11:36:11,545044+07:00     TERM=linux
+2026-12-02T11:36:11,568273+07:00 input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input3
+2026-12-02T11:36:11,579178+07:00 systemd[1]: Successfully made /usr/ read-only.
+2026-12-02T11:36:11,579360+07:00 systemd[1]: systemd 262.2-1-arch running in system mode (+PAM +AUDIT -SELINUX +APPARMOR -IMA +IPE +SMACK +SECCOMP +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF +XKBCOMMON +UTMP +LIBARCHIVE)
+2026-12-02T11:36:11,579365+07:00 systemd[1]: Detected architecture x86-64.
+2026-12-02T11:36:11,579366+07:00 systemd[1]: Running in initrd.
+2026-12-02T11:36:11,579489+07:00 fbcon: Taking over console
+2026-12-02T11:36:11,580904+07:00 Console: switching to colour frame buffer device 240x67
+2026-12-02T11:36:11,582783+07:00 systemd[1]: Initializing machine ID from random generator.
+2026-12-02T11:36:11,624414+07:00 systemd[1]: Queued start job for default target Initrd Default Target.
+2026-12-02T11:36:11,639558+07:00 systemd[1]: Expecting device /dev/disk/by-uuid/4916d227-b1c9-4be2-91af-6cc171e8d31e...
+2026-12-02T11:36:11,639825+07:00 systemd[1]: Reached target Path Units.
+2026-12-02T11:36:11,639897+07:00 systemd[1]: Reached target Slice Units.
+2026-12-02T11:36:11,639960+07:00 systemd[1]: Reached target Swaps.
+2026-12-02T11:36:11,640011+07:00 systemd[1]: Reached target Timer Units.
+2026-12-02T11:36:11,640227+07:00 systemd[1]: Listening on Journal Socket (/dev/log).
+2026-12-02T11:36:11,640377+07:00 systemd[1]: Listening on Journal Sockets.
+2026-12-02T11:36:11,641420+07:00 systemd[1]: TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:11,641564+07:00 systemd[1]: Listening on udev Kernel Socket.
+2026-12-02T11:36:11,641790+07:00 systemd[1]: Listening on udev Varlink Socket.
+2026-12-02T11:36:11,641853+07:00 systemd[1]: Reached target Socket Units.
+2026-12-02T11:36:11,641946+07:00 systemd[1]: Create List of Static Device Nodes skipped, unmet condition check ConditionFileNotEmpty=/lib/modules/6.18.65-1-cachyos-lts/modules.devname
+2026-12-02T11:36:11,645085+07:00 systemd[1]: Starting Journal Service...
+2026-12-02T11:36:11,646470+07:00 systemd[1]: Starting Load Kernel Modules...
+2026-12-02T11:36:11,646753+07:00 systemd[1]: TPM PCR OS Separator skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:11,646796+07:00 systemd[1]: TPM PCR Barrier (initrd) skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:11,648052+07:00 systemd[1]: Starting Create Static Device Nodes in /dev...
+2026-12-02T11:36:11,648290+07:00 systemd[1]: Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:11,648328+07:00 systemd[1]: TPM PCR NvPCR Initialization Separator skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:11,649405+07:00 systemd[1]: Starting Coldplug All udev Devices...
+2026-12-02T11:36:11,650587+07:00 systemd[1]: Starting Virtual Console Setup...
+2026-12-02T11:36:11,656431+07:00 systemd[1]: Finished Load Kernel Modules.
+2026-12-02T11:36:11,658243+07:00 systemd[1]: Finished Create Static Device Nodes in /dev.
+2026-12-02T11:36:11,658495+07:00 systemd[1]: Reached target Preparation for Local File Systems.
+2026-12-02T11:36:11,658536+07:00 systemd[1]: Reached target Local File Systems.
+2026-12-02T11:36:11,659402+07:00 systemd[1]: Starting Rule-based Manager for Device Events and Files...
+2026-12-02T11:36:11,661599+07:00 systemd[1]: Finished Virtual Console Setup.
+2026-12-02T11:36:11,662032+07:00 systemd-journald[154]: Collecting audit messages is disabled.
+2026-12-02T11:36:11,674937+07:00 systemd[1]: Started Rule-based Manager for Device Events and Files.
+2026-12-02T11:36:11,682365+07:00 systemd[1]: Started Journal Service.
+2026-12-02T11:36:11,730039+07:00 wmi_bus wmi_bus-PNP0C14:03: [Firmware Info]: 8F1F6436-9F42-42C8-BADC-0E9424F20C9A has zero instances
+2026-12-02T11:36:11,730043+07:00 wmi_bus wmi_bus-PNP0C14:03: [Firmware Info]: 8F1F6435-9F42-42C8-BADC-0E9424F20C9A has zero instances
+2026-12-02T11:36:11,730044+07:00 wmi_bus wmi_bus-PNP0C14:03: [Firmware Info]: 7391A661-223A-47DB-A77A-7BE84C60822D has zero instances
+2026-12-02T11:36:11,730044+07:00 wmi_bus wmi_bus-PNP0C14:03: [Firmware Info]: DF4E63B6-3BBC-4858-9737-C74F82F821F3 has zero instances
+2026-12-02T11:36:11,741216+07:00 usb 1-1: new full-speed USB device number 2 using xhci_hcd
+2026-12-02T11:36:11,745344+07:00 intel-lpss 0000:00:15.0: enabling device (0004 -> 0006)
+2026-12-02T11:36:11,745719+07:00 idma64 idma64.0: Found Intel integrated DMA 64-bit
+2026-12-02T11:36:11,750678+07:00 Key type psk registered
+2026-12-02T11:36:11,754679+07:00 intel-lpss 0000:00:15.1: enabling device (0004 -> 0006)
+2026-12-02T11:36:11,754928+07:00 idma64 idma64.1: Found Intel integrated DMA 64-bit
+2026-12-02T11:36:11,767050+07:00 nvme 0000:01:00.0: platform quirk: setting simple suspend
+2026-12-02T11:36:11,767171+07:00 nvme nvme0: pci function 0000:01:00.0
+2026-12-02T11:36:11,774264+07:00 nvme nvme0: D3 entry latency set to 8 seconds
+2026-12-02T11:36:11,821159+07:00 nvme nvme0: allocated 64 MiB host memory buffer (16 segments).
+2026-12-02T11:36:11,824161+07:00 nvme nvme0: 12/0/0 default/read/poll queues
+2026-12-02T11:36:11,830577+07:00 nvme nvme0: Ignoring bogus Namespace Identifiers
+2026-12-02T11:36:11,837498+07:00  nvme0n1: p2 p5
+2026-12-02T11:36:11,867876+07:00 usb 1-1: New USB device found, idVendor=258a, idProduct=002a, bcdDevice=10.04
+2026-12-02T11:36:11,867881+07:00 usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+2026-12-02T11:36:11,867882+07:00 usb 1-1: Product: Gaming KB 
+2026-12-02T11:36:11,867883+07:00 usb 1-1: Manufacturer: SINO WEALTH
+2026-12-02T11:36:11,870905+07:00 input: SINO WEALTH Gaming KB  as /devices/pci0000:00/0000:00:14.0/usb1/1-1/1-1:1.0/0003:258A:002A.0001/input/input4
+2026-12-02T11:36:12,002908+07:00 Setting dangerous option force_probe - tainting kernel
+2026-12-02T11:36:12,002912+07:00 Setting dangerous option force_probe - tainting kernel
+2026-12-02T11:36:12,003078+07:00 i915 0000:00:02.0: I915 probe blocked for Device ID a7a1.
+2026-12-02T11:36:12,035442+07:00 hid-generic 0003:258A:002A.0001: input,hidraw0: USB HID v1.11 Keyboard [SINO WEALTH Gaming KB ] on usb-0000:00:14.0-1/input0
+2026-12-02T11:36:12,040018+07:00 input: SINO WEALTH Gaming KB  System Control as /devices/pci0000:00/0000:00:14.0/usb1/1-1/1-1:1.1/0003:258A:002A.0002/input/input5
+2026-12-02T11:36:12,090526+07:00 input: SINO WEALTH Gaming KB  Consumer Control as /devices/pci0000:00/0000:00:14.0/usb1/1-1/1-1:1.1/0003:258A:002A.0002/input/input6
+2026-12-02T11:36:12,090631+07:00 input: SINO WEALTH Gaming KB  Keyboard as /devices/pci0000:00/0000:00:14.0/usb1/1-1/1-1:1.1/0003:258A:002A.0002/input/input7
+2026-12-02T11:36:12,090725+07:00 input: SINO WEALTH Gaming KB  Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-1/1-1:1.1/0003:258A:002A.0002/input/input8
+2026-12-02T11:36:12,090783+07:00 hid-generic 0003:258A:002A.0002: input,hiddev96,hidraw1: USB HID v1.11 Keyboard [SINO WEALTH Gaming KB ] on usb-0000:00:14.0-1/input1
+2026-12-02T11:36:12,189066+07:00 Setting dangerous option force_probe - tainting kernel
+2026-12-02T11:36:12,189070+07:00 Setting dangerous option force_probe - tainting kernel
+2026-12-02T11:36:12,202362+07:00 usb 1-2: new full-speed USB device number 3 using xhci_hcd
+2026-12-02T11:36:12,207615+07:00 Console: switching to colour dummy device 80x25
+2026-12-02T11:36:12,232634+07:00 xe 0000:00:02.0: vgaarb: deactivate vga console
+2026-12-02T11:36:12,234281+07:00 xe 0000:00:02.0: [drm] Running in SR-IOV PF mode
+2026-12-02T11:36:12,234299+07:00 xe 0000:00:02.0: [drm] Found alderlake_p/raptorlake_u (device ID a7a1) integrated display version 13.00 stepping E0
+2026-12-02T11:36:12,237058+07:00 ------------[ cut here ]------------
+2026-12-02T11:36:12,237066+07:00 xe 0000:00:02.0: [drm] Port B asks to use VBT vswing/preemph tables
+2026-12-02T11:36:12,237113+07:00 WARNING: CPU: 3 PID: 186 at drivers/gpu/drm/i915/display/intel_bios.c:2752 intel_bios_init+0x16f4/0x1f50 [xe]
+2026-12-02T11:36:12,237643+07:00 Modules linked in: xe(+) intel_vsec drm_ttm_helper drm_suballoc_helper gpu_sched drm_gpuvm drm_exec drm_gpusvm_helper i915 nvme drm_buddy i2c_algo_bit ttm nvme_core intel_gtt nvme_keyring drm_display_helper nvme_auth spi_intel_pci intel_lpss_pci spi_intel hkdf intel_lpss cec idma64 video wmi serio_raw
+2026-12-02T11:36:12,237689+07:00 CPU: 3 UID: 0 PID: 186 Comm: (udev-worker) Tainted: G     U              6.18.65-1-cachyos-lts #1 PREEMPT(full)  a3d2da6033b9c9d729a9100f8b4b63c878c712d3
+2026-12-02T11:36:12,237701+07:00 Tainted: [U]=USER
+2026-12-02T11:36:12,237702+07:00 Hardware name: HP HP Laptop 15-fd0xxx/8BB6, BIOS F.26 04/22/2026
+2026-12-02T11:36:12,237706+07:00 RIP: 0010:intel_bios_init+0x16f4/0x1f50 [xe]
+2026-12-02T11:36:12,238142+07:00 Code: 04 48 8b 7f 08 48 8b 6f 50 48 85 ed 75 03 48 8b 2f e8 70 fb ea e2 89 d9 48 89 ea 48 c7 c7 c0 de 34 c1 48 89 c6 e8 bc 4e 0c e2 <0f> 0b e9 a5 fd ff ff 8b 0c 24 41 89 d8 ba 02 00 00 00 31 ff 51 8b
+2026-12-02T11:36:12,238146+07:00 RSP: 0018:ffffcb95807f3900 EFLAGS: 00010246
+2026-12-02T11:36:12,238152+07:00 RAX: 0000000000000000 RBX: 0000000000000042 RCX: 0000000000000000
+2026-12-02T11:36:12,238155+07:00 RDX: ffff88e92f8dd048 RSI: 0000000000000001 RDI: ffff88e92f8dd040
+2026-12-02T11:36:12,238158+07:00 RBP: ffff88e5c2a7e4c0 R08: 0000000000000001 R09: ffffffffa58b93e8
+2026-12-02T11:36:12,238160+07:00 R10: 0000000000000003 R11: ffffcb95807f3740 R12: ffff88e5c693c000
+2026-12-02T11:36:12,238163+07:00 R13: ffff88e5d7ac5120 R14: 0000000000000001 R15: 0000000000000000
+2026-12-02T11:36:12,238165+07:00 FS:  00007f06dc75dcc0(0000) GS:ffff88e989423000(0000) knlGS:0000000000000000
+2026-12-02T11:36:12,238170+07:00 CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+2026-12-02T11:36:12,238172+07:00 CR2: 000055ebb52684e8 CR3: 000000010da0f004 CR4: 0000000000f70ef0
+2026-12-02T11:36:12,238176+07:00 PKRU: 55555554
+2026-12-02T11:36:12,238178+07:00 Call Trace:
+2026-12-02T11:36:12,238184+07:00  <TASK>
+2026-12-02T11:36:12,238191+07:00  intel_display_driver_probe_noirq+0x42/0x380 [xe 4c286927b7e53fd3612b966e3d33dd3d8943f24b]
+2026-12-02T11:36:12,238638+07:00  xe_display_init_early+0xa6/0x140 [xe 4c286927b7e53fd3612b966e3d33dd3d8943f24b]
+2026-12-02T11:36:12,239045+07:00  xe_device_probe+0x44a/0x950 [xe 4c286927b7e53fd3612b966e3d33dd3d8943f24b]
+2026-12-02T11:36:12,239322+07:00  xe_pci_probe+0x944/0x13a0 [xe 4c286927b7e53fd3612b966e3d33dd3d8943f24b]
+2026-12-02T11:36:12,239647+07:00  pci_device_probe+0x13b/0x320
+2026-12-02T11:36:12,239659+07:00  really_probe+0xe9/0x3f0
+2026-12-02T11:36:12,239666+07:00  ? pm_runtime_barrier+0x61/0xb0
+2026-12-02T11:36:12,239672+07:00  ? __pfx___driver_attach+0x10/0x10
+2026-12-02T11:36:12,239676+07:00  __driver_probe_device+0x90/0x190
+2026-12-02T11:36:12,239681+07:00  __driver_attach+0xb5/0x350
+2026-12-02T11:36:12,239685+07:00  bus_for_each_dev+0x12f/0x1d0
+2026-12-02T11:36:12,239693+07:00  bus_add_driver+0x146/0x2f0
+2026-12-02T11:36:12,239697+07:00  driver_register+0x75/0xe0
+2026-12-02T11:36:12,239703+07:00  xe_init+0x27/0xa0 [xe 4c286927b7e53fd3612b966e3d33dd3d8943f24b]
+2026-12-02T11:36:12,239952+07:00  ? __pfx_xe_init+0x10/0x10 [xe 4c286927b7e53fd3612b966e3d33dd3d8943f24b]
+2026-12-02T11:36:12,240167+07:00  do_one_initcall+0x8d/0x3c0
+2026-12-02T11:36:12,240176+07:00  do_init_module+0x6a/0x260
+2026-12-02T11:36:12,240181+07:00  init_module_from_file+0xc8/0x180
+2026-12-02T11:36:12,240187+07:00  idempotent_init_module+0x23e/0x360
+2026-12-02T11:36:12,240192+07:00  __x64_sys_finit_module+0x7f/0x100
+2026-12-02T11:36:12,240196+07:00  ? syscall_trace_enter+0x95/0x1d0
+2026-12-02T11:36:12,240212+07:00  do_syscall_64+0x83/0x810
+2026-12-02T11:36:12,240220+07:00  ? alloc_fd+0x12c/0x1a0
+2026-12-02T11:36:12,240228+07:00  ? __x64_sys_openat+0xf8/0x250
+2026-12-02T11:36:12,240234+07:00  ? do_syscall_64+0x83/0x810
+2026-12-02T11:36:12,240240+07:00  ? switch_fpu_return+0x59/0xf0
+2026-12-02T11:36:12,240249+07:00  ? do_syscall_64+0x235/0x810
+2026-12-02T11:36:12,240254+07:00  ? exc_page_fault+0x8f/0x1b0
+2026-12-02T11:36:12,240261+07:00  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+2026-12-02T11:36:12,240266+07:00 RIP: 0033:0x7f06dc8ab44d
+2026-12-02T11:36:12,240272+07:00 Code: ff c3 66 2e 0f 1f 84 00 00 00 00 00 90 f3 0f 1e fa 48 89 f8 48 89 f7 48 89 d6 48 89 ca 4d 89 c2 4d 89 c8 4c 8b 4c 24 08 0f 05 <48> 3d 01 f0 ff ff 73 01 c3 48 8b 0d 8b 38 10 00 f7 d8 64 89 01 48
+2026-12-02T11:36:12,240275+07:00 RSP: 002b:00007fffe0c9cad8 EFLAGS: 00000246 ORIG_RAX: 0000000000000139
+2026-12-02T11:36:12,240279+07:00 RAX: ffffffffffffffda RBX: 000055ebb5258540 RCX: 00007f06dc8ab44d
+2026-12-02T11:36:12,240282+07:00 RDX: 0000000000000004 RSI: 000055ebb5249ac0 RDI: 0000000000000036
+2026-12-02T11:36:12,240284+07:00 RBP: 00007fffe0c9cb70 R08: 0000000000000000 R09: 0000000000000000
+2026-12-02T11:36:12,240287+07:00 R10: 0000000000000000 R11: 0000000000000246 R12: 000055ebb5249ac0
+2026-12-02T11:36:12,240289+07:00 R13: 000055ebb5252700 R14: 0000000000020000 R15: 0000000000000000
+2026-12-02T11:36:12,240294+07:00  </TASK>
+2026-12-02T11:36:12,240296+07:00 ---[ end trace 0000000000000000 ]---
+2026-12-02T11:36:12,240557+07:00 xe 0000:00:02.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+2026-12-02T11:36:12,244938+07:00 xe 0000:00:02.0: [drm] Finished loading DMC firmware i915/adlp_dmc.bin (v2.20)
+2026-12-02T11:36:12,272692+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Using GuC firmware from i915/adlp_guc_70.bin version 70.49.4
+2026-12-02T11:36:12,280151+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Using HuC firmware from i915/tgl_huc.bin version 7.9.3
+2026-12-02T11:36:12,330526+07:00 usb 1-2: New USB device found, idVendor=2717, idProduct=5023, bcdDevice= 2.00
+2026-12-02T11:36:12,330546+07:00 usb 1-2: New USB device strings: Mfr=2, Product=1, SerialNumber=0
+2026-12-02T11:36:12,330547+07:00 usb 1-2: Product: MI Wireless Receiver
+2026-12-02T11:36:12,330548+07:00 usb 1-2: Manufacturer: HS6209
+2026-12-02T11:36:12,334341+07:00 input: HS6209 MI Wireless Receiver as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.0/0003:2717:5023.0003/input/input9
+2026-12-02T11:36:12,413112+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: vcs1 fused off
+2026-12-02T11:36:12,413116+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: vcs3 fused off
+2026-12-02T11:36:12,413117+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: vcs4 fused off
+2026-12-02T11:36:12,413117+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: vcs5 fused off
+2026-12-02T11:36:12,413118+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: vcs6 fused off
+2026-12-02T11:36:12,413118+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: vcs7 fused off
+2026-12-02T11:36:12,413118+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: vecs1 fused off
+2026-12-02T11:36:12,413119+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: vecs2 fused off
+2026-12-02T11:36:12,413119+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: vecs3 fused off
+2026-12-02T11:36:12,417887+07:00 hid-generic 0003:2717:5023.0003: input,hidraw2: USB HID v1.11 Keyboard [HS6209 MI Wireless Receiver] on usb-0000:00:14.0-2/input0
+2026-12-02T11:36:12,422923+07:00 input: HS6209 MI Wireless Receiver as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:2717:5023.0004/input/input10
+2026-12-02T11:36:12,423071+07:00 input: HS6209 MI Wireless Receiver Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:2717:5023.0004/input/input11
+2026-12-02T11:36:12,423162+07:00 input: HS6209 MI Wireless Receiver Consumer Control as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:2717:5023.0004/input/input12
+2026-12-02T11:36:12,448096+07:00 xe 0000:00:02.0: [drm] Registered 4 planes with drm panic
+2026-12-02T11:36:12,448102+07:00 [drm] Initialized xe 1.1.0 for 0000:00:02.0 on minor 0
+2026-12-02T11:36:12,449887+07:00 ACPI: video: Video Device [GFX0] (multi-head: yes  rom: no  post: no)
+2026-12-02T11:36:12,450437+07:00 input: Video Bus as /devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/LNXVIDEO:00/input/input15
+2026-12-02T11:36:12,473971+07:00 input: HS6209 MI Wireless Receiver System Control as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:2717:5023.0004/input/input13
+2026-12-02T11:36:12,475328+07:00 hid-generic 0003:2717:5023.0004: input,hiddev97,hidraw3: USB HID v1.11 Mouse [HS6209 MI Wireless Receiver] on usb-0000:00:14.0-2/input1
+2026-12-02T11:36:12,480021+07:00 fbcon: xedrmfb (fb0) is primary device
+2026-12-02T11:36:12,497651+07:00 Console: switching to colour frame buffer device 240x67
+2026-12-02T11:36:12,518456+07:00 xe 0000:00:02.0: [drm] fb0: xedrmfb frame buffer device
+2026-12-02T11:36:12,587443+07:00 usb 1-3: new high-speed USB device number 4 using xhci_hcd
+2026-12-02T11:36:12,688420+07:00 EXT4-fs (nvme0n1p2): mounted filesystem 4916d227-b1c9-4be2-91af-6cc171e8d31e r/w with ordered data mode. Quota mode: none.
+2026-12-02T11:36:12,713393+07:00 usb 1-3: New USB device found, idVendor=04f2, idProduct=b78f, bcdDevice= 0.08
+2026-12-02T11:36:12,713407+07:00 usb 1-3: New USB device strings: Mfr=3, Product=1, SerialNumber=2
+2026-12-02T11:36:12,713413+07:00 usb 1-3: Product: HP True Vision HD Camera
+2026-12-02T11:36:12,713417+07:00 usb 1-3: Manufacturer: Chicony
+2026-12-02T11:36:12,713420+07:00 usb 1-3: SerialNumber: 0001
+2026-12-02T11:36:12,828493+07:00 usb 1-10: new full-speed USB device number 5 using xhci_hcd
+2026-12-02T11:36:12,953548+07:00 usb 1-10: New USB device found, idVendor=0bda, idProduct=b85c, bcdDevice= 0.00
+2026-12-02T11:36:12,953579+07:00 usb 1-10: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+2026-12-02T11:36:12,953591+07:00 usb 1-10: Product: Bluetooth Radio
+2026-12-02T11:36:12,953599+07:00 usb 1-10: Manufacturer: Realtek
+2026-12-02T11:36:12,953606+07:00 usb 1-10: SerialNumber: 00e04c000001
+2026-12-02T11:36:13,093645+07:00 systemd-journald[154]: Received SIGTERM from PID 1 (systemd).
+2026-12-02T11:36:13,132476+07:00 systemd[1]: systemd 262.2-1-arch running in system mode (+PAM +AUDIT -SELINUX +APPARMOR -IMA +IPE +SMACK +SECCOMP +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF +XKBCOMMON +UTMP +LIBARCHIVE)
+2026-12-02T11:36:13,132487+07:00 systemd[1]: Detected architecture x86-64.
+2026-12-02T11:36:13,139528+07:00 systemd[1]: Hostname set to <mydestop>.
+2026-12-02T11:36:13,198840+07:00 systemd[1]: bpf-restrict-fs: LSM BPF program attached
+2026-12-02T11:36:13,370817+07:00 zram: Added device: zram0
+2026-12-02T11:36:13,464044+07:00 systemd[1]: initrd-switch-root.service: Deactivated successfully.
+2026-12-02T11:36:13,464102+07:00 systemd[1]: Stopped Switch Root.
+2026-12-02T11:36:13,464516+07:00 systemd[1]: systemd-journald.service: Scheduled restart job, restart counter is at 1.
+2026-12-02T11:36:13,464711+07:00 systemd[1]: Created slice CUPS Slice.
+2026-12-02T11:36:13,464855+07:00 systemd[1]: Created slice Slice /system/dirmngr.
+2026-12-02T11:36:13,464999+07:00 systemd[1]: Created slice Slice /system/getty.
+2026-12-02T11:36:13,465161+07:00 systemd[1]: Created slice Slice /system/gpg-agent.
+2026-12-02T11:36:13,465307+07:00 systemd[1]: Created slice Slice /system/gpg-agent-browser.
+2026-12-02T11:36:13,465443+07:00 systemd[1]: Created slice Slice /system/gpg-agent-extra.
+2026-12-02T11:36:13,465583+07:00 systemd[1]: Created slice Slice /system/gpg-agent-ssh.
+2026-12-02T11:36:13,465713+07:00 systemd[1]: Created slice Slice /system/keyboxd.
+2026-12-02T11:36:13,465850+07:00 systemd[1]: Created slice Slice /system/modprobe.
+2026-12-02T11:36:13,465987+07:00 systemd[1]: Created slice Slice /system/systemd-zram-setup.
+2026-12-02T11:36:13,466061+07:00 systemd[1]: Created slice User and Session Slice.
+2026-12-02T11:36:13,466072+07:00 systemd[1]: Dispatch Password Requests to Console Directory Watch skipped, unmet condition check ConditionPathExists=!/run/plymouth/pid
+2026-12-02T11:36:13,466091+07:00 systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+2026-12-02T11:36:13,466162+07:00 systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+2026-12-02T11:36:13,466172+07:00 systemd[1]: Expecting device /dev/zram0...
+2026-12-02T11:36:13,466229+07:00 systemd[1]: Reached target Local dm-clone Devices.
+2026-12-02T11:36:13,466718+07:00 systemd[1]: Reached target Login Prompts.
+2026-12-02T11:36:13,467367+07:00 systemd[1]: Reached target Image Downloads.
+2026-12-02T11:36:13,467377+07:00 systemd[1]: Stopped target Switch Root.
+2026-12-02T11:36:13,467387+07:00 systemd[1]: Stopped target Initrd File Systems.
+2026-12-02T11:36:13,467910+07:00 systemd[1]: Stopped target Initrd Root File System.
+2026-12-02T11:36:13,468725+07:00 systemd[1]: Reached target Local Integrity Protected Volumes.
+2026-12-02T11:36:13,469270+07:00 systemd[1]: Reached target Remote File Systems.
+2026-12-02T11:36:13,469951+07:00 systemd[1]: Reached target Slice Units.
+2026-12-02T11:36:13,470541+07:00 systemd[1]: Reached target Local Verity Protected Volumes.
+2026-12-02T11:36:13,471114+07:00 systemd[1]: Listening on Device-mapper event daemon FIFOs.
+2026-12-02T11:36:13,471681+07:00 systemd[1]: Listening on LVM2 poll daemon socket.
+2026-12-02T11:36:13,472566+07:00 systemd[1]: Listening on Query the User Interactively for a Password.
+2026-12-02T11:36:13,473116+07:00 systemd[1]: Listening on Process Core Dump Socket.
+2026-12-02T11:36:13,473899+07:00 systemd[1]: Listening on Credential Encryption/Decryption.
+2026-12-02T11:36:13,474376+07:00 systemd[1]: Listening on Disk Encryption Enrollment Service Socket.
+2026-12-02T11:36:13,474947+07:00 systemd[1]: Listening on Factory Reset Management.
+2026-12-02T11:36:13,475341+07:00 systemd[1]: Listening on Hostname Service Socket.
+2026-12-02T11:36:13,476237+07:00 systemd[1]: Listening on Console Output Muting Service Socket.
+2026-12-02T11:36:13,476358+07:00 systemd[1]: Listening on Userspace Out-Of-Memory (OOM) Killer Socket.
+2026-12-02T11:36:13,476793+07:00 systemd[1]: TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:13,476817+07:00 systemd[1]: Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+2026-12-02T11:36:13,477215+07:00 systemd[1]: Listening on Disk Repartitioning Service Socket.
+2026-12-02T11:36:13,477320+07:00 systemd[1]: Listening on Resolve Monitor Varlink Socket.
+2026-12-02T11:36:13,477358+07:00 systemd[1]: Listening on Resolve Service Varlink Socket.
+2026-12-02T11:36:13,478286+07:00 systemd[1]: Listening on Simple Block Device Backed Storage Provider.
+2026-12-02T11:36:13,478852+07:00 systemd[1]: Listening on Simple File System Backed Storage Provider.
+2026-12-02T11:36:13,479550+07:00 systemd[1]: Listening on System Install Tool.
+2026-12-02T11:36:13,480106+07:00 systemd[1]: Listening on System Updates.
+2026-12-02T11:36:13,480378+07:00 systemd[1]: Listening on udev Varlink Socket.
+2026-12-02T11:36:13,480932+07:00 systemd[1]: Listening on User Database Manager Socket.
+2026-12-02T11:36:13,481738+07:00 systemd[1]: Mounting Huge Pages File System...
+2026-12-02T11:36:13,482161+07:00 systemd[1]: Mounting POSIX Message Queue File System...
+2026-12-02T11:36:13,483002+07:00 systemd[1]: Mounting Kernel Debug File System...
+2026-12-02T11:36:13,492590+07:00 systemd[1]: Mounting Kernel Trace File System...
+2026-12-02T11:36:13,493620+07:00 systemd[1]: Starting Create List of Static Device Nodes...
+2026-12-02T11:36:13,494168+07:00 systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+2026-12-02T11:36:13,494490+07:00 systemd[1]: Load Kernel Module configfs skipped, unmet condition check ConditionKernelModuleLoaded=!configfs
+2026-12-02T11:36:13,495530+07:00 systemd[1]: Mounting Kernel Configuration File System...
+2026-12-02T11:36:13,495589+07:00 systemd[1]: Load Kernel Module drm skipped, unmet condition check ConditionKernelModuleLoaded=!drm
+2026-12-02T11:36:13,495629+07:00 systemd[1]: Load Kernel Module fuse skipped, unmet condition check ConditionKernelModuleLoaded=!fuse
+2026-12-02T11:36:13,496533+07:00 systemd[1]: Mounting FUSE Control File System...
+2026-12-02T11:36:13,497316+07:00 systemd[1]: plymouth-switch-root.service: Deactivated successfully.
+2026-12-02T11:36:13,497378+07:00 systemd[1]: Stopped Plymouth switch root service.
+2026-12-02T11:36:13,497577+07:00 systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+2026-12-02T11:36:13,499975+07:00 systemd[1]: Starting Journal Service...
+2026-12-02T11:36:13,503015+07:00 systemd[1]: Starting Load Kernel Modules...
+2026-12-02T11:36:13,503137+07:00 systemd[1]: TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:13,503216+07:00 systemd[1]: TPM PCR OS Separator skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:13,504195+07:00 systemd[1]: Starting Remount Root and Kernel File Systems...
+2026-12-02T11:36:13,504412+07:00 systemd[1]: Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:13,504476+07:00 systemd[1]: TPM PCR NvPCR Initialization Separator skipped, unmet condition check ConditionPathExists=/etc/initrd-release
+2026-12-02T11:36:13,504517+07:00 systemd[1]: Reached target Local Encrypted Volumes.
+2026-12-02T11:36:13,505613+07:00 systemd[1]: TPM NvPCR Product ID Measurement skipped, unmet condition check ConditionSecurity=measured-os
+2026-12-02T11:36:13,507454+07:00 systemd[1]: Starting Load udev Rules from Credentials...
+2026-12-02T11:36:13,509261+07:00 systemd[1]: Starting Coldplug All udev Devices...
+2026-12-02T11:36:13,516826+07:00 systemd[1]: Mounted Huge Pages File System.
+2026-12-02T11:36:13,517162+07:00 systemd[1]: Mounted POSIX Message Queue File System.
+2026-12-02T11:36:13,518988+07:00 systemd[1]: Mounted Kernel Debug File System.
+2026-12-02T11:36:13,520476+07:00 systemd[1]: Mounted Kernel Trace File System.
+2026-12-02T11:36:13,521922+07:00 systemd[1]: Finished Create List of Static Device Nodes.
+2026-12-02T11:36:13,523464+07:00 systemd[1]: Mounted Kernel Configuration File System.
+2026-12-02T11:36:13,524546+07:00 systemd[1]: Mounted FUSE Control File System.
+2026-12-02T11:36:13,526794+07:00 systemd-journald[331]: Collecting audit messages is disabled.
+2026-12-02T11:36:13,527918+07:00 systemd[1]: Finished Load udev Rules from Credentials.
+2026-12-02T11:36:13,531261+07:00 systemd[1]: Starting Create Static Device Nodes in /dev gracefully...
+2026-12-02T11:36:13,532324+07:00 EXT4-fs (nvme0n1p2): re-mounted 4916d227-b1c9-4be2-91af-6cc171e8d31e.
+2026-12-02T11:36:13,532859+07:00 Asymmetric key parser 'pkcs8' registered
+2026-12-02T11:36:13,533428+07:00 i2c_dev: i2c /dev entries driver
+2026-12-02T11:36:13,533769+07:00 systemd[1]: Started Journal Service.
+2026-12-02T11:36:13,538790+07:00 device-mapper: uevent: version 1.0.3
+2026-12-02T11:36:13,538865+07:00 device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev
+2026-12-02T11:36:13,553977+07:00 systemd-journald[331]: Received client request to flush runtime journal.
+2026-12-02T11:36:13,713384+07:00 zram0: detected capacity change from 0 to 16002048
+2026-12-02T11:36:13,750851+07:00 mc: Linux media interface: v0.10
+2026-12-02T11:36:13,775241+07:00 Bluetooth: Core ver 2.22
+2026-12-02T11:36:13,775459+07:00 NET: Registered PF_BLUETOOTH protocol family
+2026-12-02T11:36:13,775461+07:00 Bluetooth: HCI device and connection manager initialized
+2026-12-02T11:36:13,775466+07:00 Bluetooth: HCI socket layer initialized
+2026-12-02T11:36:13,775468+07:00 Bluetooth: L2CAP socket layer initialized
+2026-12-02T11:36:13,775472+07:00 Bluetooth: SCO socket layer initialized
+2026-12-02T11:36:13,785030+07:00 videodev: Linux video capture interface: v2.00
+2026-12-02T11:36:13,793575+07:00 mousedev: PS/2 mouse device common for all mice
+2026-12-02T11:36:13,803938+07:00 Adding 8001020k swap on /dev/zram0.  Priority:100 extents:1 across:8001020k SSDsc
+2026-12-02T11:36:13,824936+07:00 input: Intel HID events as /devices/platform/INTC1078:00/input/input16
+2026-12-02T11:36:13,828846+07:00 intel-hid INTC1078:00: platform supports 5 button array
+2026-12-02T11:36:13,831393+07:00 Bluetooth: hci0: RTL: examining hci_ver=0b hci_rev=000b lmp_ver=0b lmp_subver=8852
+2026-12-02T11:36:13,831509+07:00 usbcore: registered new interface driver btusb
+2026-12-02T11:36:13,831565+07:00 input: Intel HID 5 button array as /devices/platform/INTC1078:00/input/input17
+2026-12-02T11:36:13,832320+07:00 Bluetooth: hci0: RTL: rom_version status=0 version=1
+2026-12-02T11:36:13,833332+07:00 Bluetooth: hci0: RTL: btrtl_initialize: key id 0
+2026-12-02T11:36:13,833337+07:00 Bluetooth: hci0: RTL: loading rtl_bt/rtl8852bu_fw.bin
+2026-12-02T11:36:13,835300+07:00 Bluetooth: hci0: RTL: loading rtl_bt/rtl8852bu_config.bin
+2026-12-02T11:36:13,835551+07:00 Bluetooth: hci0: RTL: cfg_sz 6, total sz 62539
+2026-12-02T11:36:13,878086+07:00 intel_pmc_core INT33A1:00:  initialized
+2026-12-02T11:36:13,878361+07:00 uvcvideo 1-3:1.0: Found UVC 1.10 device HP True Vision HD Camera (04f2:b78f)
+2026-12-02T11:36:13,899180+07:00 usbcore: registered new interface driver uvcvideo
+2026-12-02T11:36:13,905356+07:00 resource: resource sanity check: requesting [mem 0x00000000fedc0000-0x00000000fedcffff], which spans more than pnp 00:03 [mem 0xfedc0000-0xfedc7fff]
+2026-12-02T11:36:13,905364+07:00 caller igen6_probe+0x1c2/0xc00 [igen6_edac] mapping multiple BARs
+2026-12-02T11:36:13,905426+07:00 EDAC MC0: Giving out device to module igen6_edac controller Intel_client_SoC MC#0: DEV 0000:00:00.0 (INTERRUPT)
+2026-12-02T11:36:13,905579+07:00 EDAC MC1: Giving out device to module igen6_edac controller Intel_client_SoC MC#1: DEV 0000:00:00.0 (INTERRUPT)
+2026-12-02T11:36:13,905627+07:00 EDAC igen6: v2.5.1
+2026-12-02T11:36:13,921977+07:00 input: PC Speaker as /devices/platform/pcspkr/input/input18
+2026-12-02T11:36:13,932769+07:00 input: HP WMI hotkeys as /devices/virtual/input/input19
+2026-12-02T11:36:14,055333+07:00 input: SYNA32DC:00 06CB:CEE7 Mouse as /devices/pci0000:00/0000:00:15.1/i2c_designware.1/i2c-1/i2c-SYNA32DC:00/0018:06CB:CEE7.0005/input/input20
+2026-12-02T11:36:14,055679+07:00 input: SYNA32DC:00 06CB:CEE7 Touchpad as /devices/pci0000:00/0000:00:15.1/i2c_designware.1/i2c-1/i2c-SYNA32DC:00/0018:06CB:CEE7.0005/input/input21
+2026-12-02T11:36:14,055905+07:00 hid-generic 0018:06CB:CEE7.0005: input,hidraw4: I2C HID v1.00 Mouse [SYNA32DC:00 06CB:CEE7] on i2c-SYNA32DC:00
+2026-12-02T11:36:14,074503+07:00 mei_me 0000:00:16.0: enabling device (0000 -> 0002)
+2026-12-02T11:36:14,078078+07:00 spi-nor spi0.0: supply vcc not found, using dummy regulator
+2026-12-02T11:36:14,080538+07:00 RAPL PMU: API unit is 2^-32 Joules, 3 fixed counters, 655360 ms ovfl timer
+2026-12-02T11:36:14,080548+07:00 RAPL PMU: hw unit of domain pp0-core 2^-14 Joules
+2026-12-02T11:36:14,080551+07:00 RAPL PMU: hw unit of domain package 2^-14 Joules
+2026-12-02T11:36:14,080554+07:00 RAPL PMU: hw unit of domain pp1-gpu 2^-14 Joules
+2026-12-02T11:36:14,085174+07:00 i801_smbus 0000:00:1f.4: SPD Write Disable is set
+2026-12-02T11:36:14,085251+07:00 i801_smbus 0000:00:1f.4: SMBus using PCI interrupt
+2026-12-02T11:36:14,087943+07:00 Creating 1 MTD partitions on "0000:00:1f.5":
+2026-12-02T11:36:14,087953+07:00 0x000000000000-0x000001000000 : "BIOS"
+2026-12-02T11:36:14,095263+07:00 i2c i2c-12: Successfully instantiated SPD at 0x50
+2026-12-02T11:36:14,147691+07:00 mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [xe])
+2026-12-02T11:36:14,154237+07:00 input: SYNA32DC:00 06CB:CEE7 Mouse as /devices/pci0000:00/0000:00:15.1/i2c_designware.1/i2c-1/i2c-SYNA32DC:00/0018:06CB:CEE7.0005/input/input23
+2026-12-02T11:36:14,154561+07:00 input: SYNA32DC:00 06CB:CEE7 Touchpad as /devices/pci0000:00/0000:00:15.1/i2c_designware.1/i2c-1/i2c-SYNA32DC:00/0018:06CB:CEE7.0005/input/input24
+2026-12-02T11:36:14,154686+07:00 hid-multitouch 0018:06CB:CEE7.0005: input,hidraw4: I2C HID v1.00 Mouse [SYNA32DC:00 06CB:CEE7] on i2c-SYNA32DC:00
+2026-12-02T11:36:14,162340+07:00 Bluetooth: hci0: RTL: fw version 0x127cfd78
+2026-12-02T11:36:14,178780+07:00 intel_rapl_msr: PL4 support detected.
+2026-12-02T11:36:14,178817+07:00 intel_rapl_common: Found RAPL domain package
+2026-12-02T11:36:14,178821+07:00 intel_rapl_common: Found RAPL domain core
+2026-12-02T11:36:14,178822+07:00 intel_rapl_common: Found RAPL domain uncore
+2026-12-02T11:36:14,180764+07:00 cfg80211: Loading compiled-in X.509 certificates for regulatory database
+2026-12-02T11:36:14,184543+07:00 ee1004 12-0050: 512 byte EE1004-compliant SPD EEPROM, read-only
+2026-12-02T11:36:14,185578+07:00 Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+2026-12-02T11:36:14,185684+07:00 Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+2026-12-02T11:36:14,202180+07:00 proc_thermal_pci 0000:00:04.0: enabling device (0000 -> 0002)
+2026-12-02T11:36:14,202345+07:00 intel_rapl_common: Found RAPL domain package
+2026-12-02T11:36:14,246319+07:00 Bluetooth: hci0: AOSP extensions version v1.00
+2026-12-02T11:36:14,308707+07:00 intel_tcc_cooling: TCC Offset locked
+2026-12-02T11:36:14,315928+07:00 snd_soc_avs 0000:00:1f.3: Digital mics found on Skylake+ platform, using SOF driver
+2026-12-02T11:36:14,318687+07:00 rtw89_8852be 0000:02:00.0: loaded firmware rtw89/rtw8852b_fw-1.bin
+2026-12-02T11:36:14,318749+07:00 rtw89_8852be 0000:02:00.0: enabling device (0000 -> 0003)
+2026-12-02T11:36:14,325937+07:00 rtw89_8852be 0000:02:00.0: Firmware version 0.29.29.15 (6fb3ec41), cmd version 0, type 5
+2026-12-02T11:36:14,325946+07:00 rtw89_8852be 0000:02:00.0: Firmware version 0.29.29.15 (6fb3ec41), cmd version 0, type 3
+2026-12-02T11:36:14,552075+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: enabling device (0000 -> 0002)
+2026-12-02T11:36:14,552320+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: DSP detected with PCI class/subclass/prog-if 0x040100
+2026-12-02T11:36:14,552376+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: bound 0000:00:02.0 (ops intel_audio_component_bind_ops [xe])
+2026-12-02T11:36:14,559524+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: use msi interrupt mode
+2026-12-02T11:36:14,590608+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: hda codecs found, mask 5
+2026-12-02T11:36:14,590612+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: using HDA machine driver skl_hda_dsp_generic now
+2026-12-02T11:36:14,590614+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: NHLT device BT(0) detected, ssp_mask 0x4
+2026-12-02T11:36:14,590615+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: BT link detected in NHLT tables: 0x4
+2026-12-02T11:36:14,590617+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: DMICs detected in NHLT tables: 2
+2026-12-02T11:36:14,595706+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware paths/files for ipc type 0:
+2026-12-02T11:36:14,595709+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3:  Firmware file:     intel/sof/sof-rpl.ri
+2026-12-02T11:36:14,595710+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3:  Topology file:     intel/sof-tplg/sof-hda-generic-2ch.tplg
+2026-12-02T11:36:14,596092+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware info: version 2:2:0-57864
+2026-12-02T11:36:14,596094+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware: ABI 3:22:1 Kernel ABI 3:23:1
+2026-12-02T11:36:14,622209+07:00 rtw89_8852be 0000:02:00.0: chip rfe_type is 1
+2026-12-02T11:36:14,652124+07:00 rtw89_8852be 0000:02:00.0: rfkill hardware state changed to enable
+2026-12-02T11:36:14,693320+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware info: version 2:2:0-57864
+2026-12-02T11:36:14,693326+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: Firmware: ABI 3:22:1 Kernel ABI 3:23:1
+2026-12-02T11:36:14,712047+07:00 sof-audio-pci-intel-tgl 0000:00:1f.3: Topology: ABI 3:22:1 Kernel ABI 3:23:1
+2026-12-02T11:36:14,712240+07:00 skl_hda_dsp_generic skl_hda_dsp_generic: ASoC: Parent card not yet available, widget card binding deferred
+2026-12-02T11:36:14,743649+07:00 snd_hda_codec_alc269 ehdaudio0D0: ALC236: picked fixup  for PCI SSID 103c:0000
+2026-12-02T11:36:14,744102+07:00 snd_hda_codec_alc269 ehdaudio0D0: autoconfig for ALC236: line_outs=1 (0x14/0x0/0x0/0x0/0x0) type:speaker
+2026-12-02T11:36:14,744106+07:00 snd_hda_codec_alc269 ehdaudio0D0:    speaker_outs=0 (0x0/0x0/0x0/0x0/0x0)
+2026-12-02T11:36:14,744108+07:00 snd_hda_codec_alc269 ehdaudio0D0:    hp_outs=1 (0x21/0x0/0x0/0x0/0x0)
+2026-12-02T11:36:14,744110+07:00 snd_hda_codec_alc269 ehdaudio0D0:    mono: mono_out=0x0
+2026-12-02T11:36:14,744111+07:00 snd_hda_codec_alc269 ehdaudio0D0:    inputs:
+2026-12-02T11:36:14,744112+07:00 snd_hda_codec_alc269 ehdaudio0D0:      Mic=0x19
+2026-12-02T11:36:14,948073+07:00 skl_hda_dsp_generic skl_hda_dsp_generic: hda_dsp_hdmi_build_controls: no PCM in topology for HDMI converter 3
+2026-12-02T11:36:14,970003+07:00 input: sof-hda-dsp Mic as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input26
+2026-12-02T11:36:14,970067+07:00 input: sof-hda-dsp Headphone as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input27
+2026-12-02T11:36:14,970112+07:00 input: sof-hda-dsp HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input28
+2026-12-02T11:36:14,970159+07:00 input: sof-hda-dsp HDMI/DP,pcm=4 as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input29
+2026-12-02T11:36:14,970214+07:00 input: sof-hda-dsp HDMI/DP,pcm=5 as /devices/pci0000:00/0000:00:1f.3/skl_hda_dsp_generic/sound/card0/input30
+2026-12-02T11:36:15,347718+07:00 ACPI BIOS Error (bug): AE_AML_BUFFER_LIMIT, Index (0x000000032) is beyond end of object (length 0x32) (20250807/exoparg2-393)
+2026-12-02T11:36:15,347728+07:00 ACPI Error: Aborting method \_SB.WMID.WQBZ due to previous error (AE_AML_BUFFER_LIMIT) (20250807/psparse-543)
+2026-12-02T11:36:15,347733+07:00 ACPI Error: Aborting method \_SB.WMID.WQBE due to previous error (AE_AML_BUFFER_LIMIT) (20250807/psparse-543)
+2026-12-02T11:36:15,354871+07:00 hp_bioscfg: Returned error 0x3, "Invalid command value/Feature not supported"
+2026-12-02T11:36:15,627933+07:00 Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+2026-12-02T11:36:15,627941+07:00 Bluetooth: BNEP filters: protocol multicast
+2026-12-02T11:36:15,627948+07:00 Bluetooth: BNEP socket layer initialized
+2026-12-02T11:36:15,630399+07:00 Bluetooth: MGMT ver 1.23
+2026-12-02T11:36:15,639820+07:00 NET: Registered PF_ALG protocol family
+2026-12-02T11:36:17,698805+07:00 rfkill: input handler disabled
+2026-12-02T11:36:18,283353+07:00 Bluetooth: RFCOMM TTY layer initialized
+2026-12-02T11:36:18,283361+07:00 Bluetooth: RFCOMM socket layer initialized
+2026-12-02T11:36:18,283364+07:00 Bluetooth: RFCOMM ver 1.11
+2026-12-02T11:36:19,536899+07:00 wlan0: authenticate with d0:59:19:9e:b3:bc (local address=cc:47:40:bd:72:06)
+2026-12-02T11:36:19,536903+07:00 wlan0: send auth to d0:59:19:9e:b3:bc (try 1/3)
+2026-12-02T11:36:19,541644+07:00 wlan0: authenticated
+2026-12-02T11:36:19,542208+07:00 wlan0: associate with d0:59:19:9e:b3:bc (try 1/3)
+2026-12-02T11:36:19,544220+07:00 wlan0: RX AssocResp from d0:59:19:9e:b3:bc (capab=0x1831 status=0 aid=4)
+2026-12-02T11:36:19,652721+07:00 wlan0: associated
+2026-12-02T11:36:19,652950+07:00 wlan0: Limiting TX power to 30 (30 - 0) dBm as advertised by d0:59:19:9e:b3:bc
+2026-12-02T11:36:19,894320+07:00 warning: `tokio-rt-worker' uses wireless extensions which will stop working for Wi-Fi 7 hardware; use nl80211
+2026-12-02T11:36:19,991370+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=58043 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:20,116690+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=58137 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:20,324476+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=58317 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:20,696780+07:00 tun: Universal TUN/TAP device driver, 1.6
+2026-12-02T11:36:20,712688+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=fe80:0000:0000:0000:5641:2f3f:5427:c188 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=861877 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:20,809581+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=172.16.0.2 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=361 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:20,874378+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=fe80:0000:0000:0000:5641:2f3f:5427:c188 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=861877 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:20,912681+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=172.16.0.2 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=452 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:21,180431+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=fe80:0000:0000:0000:5641:2f3f:5427:c188 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=861877 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:21,180502+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=172.16.0.2 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=556 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:21,384094+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:21,384529+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=59219 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:21,565718+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:21,810351+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:22,186119+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=59232 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:22,408844+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=59416 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:22,911739+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=fe80:0000:0000:0000:5641:2f3f:5427:c188 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=861877 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:22,911776+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=59783 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:22,976878+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:23,173551+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=fe80:0000:0000:0000:5641:2f3f:5427:c188 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=861877 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:23,676138+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=fe80:0000:0000:0000:5641:2f3f:5427:c188 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=861877 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:36:37,595964+07:00 rfkill: input handler enabled
+2026-12-02T11:36:38,483870+07:00 rfkill: input handler disabled
+2026-12-02T11:36:38,665015+07:00 nvme nvme0: using unchecked data buffer
+2026-12-02T11:36:47,021930+07:00 /proc/cgroups lists only v1 controllers, use cgroup.controllers of root cgroup for v2 info
+2026-12-02T11:37:07,922623+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=172.16.0.2 DST=224.0.0.252 LEN=52 TOS=0x00 PREC=0x00 TTL=255 ID=2727 PROTO=UDP SPT=5355 DPT=5355 LEN=32 
+2026-12-02T11:37:07,922690+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=fe80:0000:0000:0000:5641:2f3f:5427:c188 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=72 TC=0 HOPLIMIT=255 FLOWLBL=861877 PROTO=UDP SPT=5355 DPT=5355 LEN=32 
+2026-12-02T11:37:08,037544+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=72 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=32 
+2026-12-02T11:37:08,037606+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=52 TOS=0x00 PREC=0x00 TTL=255 ID=10594 PROTO=UDP SPT=5355 DPT=5355 LEN=32 
+2026-12-02T11:37:20,330660+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=172.16.0.2 DST=224.0.0.252 LEN=52 TOS=0x00 PREC=0x00 TTL=255 ID=8489 PROTO=UDP SPT=5355 DPT=5355 LEN=32 
+2026-12-02T11:37:21,564162+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=72 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=32 
+2026-12-02T11:37:40,305258+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=52 TOS=0x00 PREC=0x00 TTL=255 ID=25106 PROTO=UDP SPT=5355 DPT=5355 LEN=32 
+2026-12-02T11:37:41,554206+07:00 [UFW BLOCK] IN=CloudflareWARP OUT= MAC= SRC=fe80:0000:0000:0000:5641:2f3f:5427:c188 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=72 TC=0 HOPLIMIT=255 FLOWLBL=861877 PROTO=UDP SPT=5355 DPT=5355 LEN=32 
+2026-12-02T11:58:33,361798+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:35,263049+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:37,273769+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:39,318497+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:41,435382+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:43,492710+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:44,877964+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:58:44,878004+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=53280 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:58:45,446070+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:46,039830+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:58:46,039901+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=53470 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:58:46,289926+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=53690 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:58:47,289787+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:58:47,434932+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:49,426707+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:51,404637+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:53,455751+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:53,794562+07:00 rtw89_8852be 0000:02:00.0: FW status = 0x79001100
+2026-12-02T11:58:53,794569+07:00 rtw89_8852be 0000:02:00.0: FW BADADDR = 0x8888
+2026-12-02T11:58:53,794572+07:00 rtw89_8852be 0000:02:00.0: FW EPC/RA = 0x0
+2026-12-02T11:58:53,794576+07:00 rtw89_8852be 0000:02:00.0: FW MISC = 0xb8980100
+2026-12-02T11:58:53,794579+07:00 rtw89_8852be 0000:02:00.0: R_AX_HALT_C2H = 0x1
+2026-12-02T11:58:53,794582+07:00 rtw89_8852be 0000:02:00.0: R_AX_SER_DBG_INFO = 0xf00000b9
+2026-12-02T11:58:53,794589+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a412f
+2026-12-02T11:58:53,794692+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4129
+2026-12-02T11:58:53,794797+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4123
+2026-12-02T11:58:53,794901+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4125
+2026-12-02T11:58:53,794928+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4129
+2026-12-02T11:58:53,795031+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4129
+2026-12-02T11:58:53,795058+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4129
+2026-12-02T11:58:53,795161+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4123
+2026-12-02T11:58:53,795188+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4123
+2026-12-02T11:58:53,795291+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4125
+2026-12-02T11:58:53,795318+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4125
+2026-12-02T11:58:53,795422+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4125
+2026-12-02T11:58:53,795526+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4121
+2026-12-02T11:58:53,795630+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a412f
+2026-12-02T11:58:53,795735+07:00 rtw89_8852be 0000:02:00.0: [ERR]fw PC = 0xb89a4121
+2026-12-02T11:58:53,795745+07:00 rtw89_8852be 0000:02:00.0: --->
+                                 err=0x1
+2026-12-02T11:58:53,795839+07:00 rtw89_8852be 0000:02:00.0: R_AX_SER_DBG_INFO =0xf00000b9
+2026-12-02T11:58:53,795842+07:00 rtw89_8852be 0000:02:00.0: R_AX_SER_DBG_INFO =0xf00000b9
+2026-12-02T11:58:53,795845+07:00 rtw89_8852be 0000:02:00.0: DBG Counter 1 (R_AX_DRV_FW_HSK_4)=0xdeadbeef
+2026-12-02T11:58:53,795848+07:00 rtw89_8852be 0000:02:00.0: DBG Counter 2 (R_AX_DRV_FW_HSK_5)=0xdeadbeef
+2026-12-02T11:58:53,795853+07:00 rtw89_8852be 0000:02:00.0: R_AX_DMAC_ERR_ISR=0x00000000
+2026-12-02T11:58:53,795856+07:00 rtw89_8852be 0000:02:00.0: R_AX_DMAC_ERR_IMR=0xffffffff
+2026-12-02T11:58:53,795864+07:00 rtw89_8852be 0000:02:00.0: R_AX_CMAC_ERR_ISR [0]=0x00000008
+2026-12-02T11:58:53,795867+07:00 rtw89_8852be 0000:02:00.0: R_AX_CMAC_FUNC_EN [0]=0xf000003f
+2026-12-02T11:58:53,795870+07:00 rtw89_8852be 0000:02:00.0: R_AX_CK_EN [0]=0xffffffff
+2026-12-02T11:58:53,795873+07:00 rtw89_8852be 0000:02:00.0: R_AX_DLE_CTRL [0]=0x8006c001
+2026-12-02T11:58:53,795876+07:00 rtw89_8852be 0000:02:00.0: R_AX_PHYINFO_ERR_IMR [0]=0x00000020
+2026-12-02T11:58:53,795879+07:00 rtw89_8852be 0000:02:00.0: R_AX_CMAC_ERR_IMR [0]=0xffffffff
+2026-12-02T11:58:53,795882+07:00 rtw89_8852be 0000:02:00.0: [CMAC] : CMAC1 not enabled
+2026-12-02T11:58:53,795885+07:00 rtw89_8852be 0000:02:00.0: R_AX_RPQ_RXBD_IDX =0x00e900e9
+2026-12-02T11:58:53,795888+07:00 rtw89_8852be 0000:02:00.0: R_AX_DBG_ERR_FLAG=0x00000000
+2026-12-02T11:58:53,795890+07:00 rtw89_8852be 0000:02:00.0: R_AX_LBC_WATCHDOG=0x00000081
+2026-12-02T11:58:53,795891+07:00 rtw89_8852be 0000:02:00.0: <---
+2026-12-02T11:58:53,795892+07:00 rtw89_8852be 0000:02:00.0: SER catches error: 0x1
+2026-12-02T11:58:54,245315+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:55,457471+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:57,135859+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:58:59,184393+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:59:01,168015+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:59:02,240679+07:00 rtw89_8852be 0000:02:00.0: Update probe request failed
+2026-12-02T11:59:02,327032+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:59:03,152133+07:00 rtw89_8852be 0000:02:00.0: firmware failed to ack for entering ps mode
+2026-12-02T11:59:03,557626+07:00 wlan0: deauthenticating from d0:59:19:9e:b3:bc by local choice (Reason: 3=DEAUTH_LEAVING)
+2026-12-02T11:59:03,773667+07:00 rtw89_8852be 0000:02:00.0: timed out to flush queues
+2026-12-02T11:59:04,030708+07:00 rtw89_8852be 0000:02:00.0: timed out to flush queues
+2026-12-02T11:59:04,248695+07:00 rtw89_8852be 0000:02:00.0: timed out to flush queues
+2026-12-02T11:59:07,843462+07:00 rtw89_8852be 0000:02:00.0: c2h reg timeout
+2026-12-02T11:59:07,849946+07:00 rtw89_8852be 0000:02:00.0: FW does not process h2c registers
+2026-12-02T11:59:13,009713+07:00 wlan0: authenticate with d0:59:19:9e:b3:bc (local address=cc:47:40:bd:72:06)
+2026-12-02T11:59:13,009716+07:00 wlan0: send auth to d0:59:19:9e:b3:bc (try 1/3)
+2026-12-02T11:59:13,025849+07:00 wlan0: authenticated
+2026-12-02T11:59:13,025970+07:00 wlan0: associate with d0:59:19:9e:b3:bc (try 1/3)
+2026-12-02T11:59:13,035149+07:00 wlan0: RX AssocResp from d0:59:19:9e:b3:bc (capab=0x1831 status=0 aid=4)
+2026-12-02T11:59:13,144437+07:00 wlan0: associated
+2026-12-02T11:59:13,144466+07:00 wlan0: Limiting TX power to 30 (30 - 0) dBm as advertised by d0:59:19:9e:b3:bc
+2026-12-02T11:59:13,458147+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=56982 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:59:13,600116+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=cc:47:40:bd:72:06:d0:59:19:9e:b3:bb:08:00 SRC=162.159.198.2 DST=192.168.2.13 LEN=147 TOS=0x04 PREC=0x00 TTL=52 ID=0 DF PROTO=UDP SPT=443 DPT=57968 LEN=127 
+2026-12-02T11:59:13,708361+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=57222 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:59:13,958889+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=54 TOS=0x00 PREC=0x00 TTL=255 ID=57402 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:59:14,112620+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=cc:47:40:bd:72:06:d0:59:19:9e:b3:bb:08:00 SRC=192.168.2.253 DST=192.168.2.13 LEN=165 TOS=0x00 PREC=0x00 TTL=64 ID=26868 DF PROTO=UDP SPT=53 DPT=46879 LEN=145 
+2026-12-02T11:59:14,130068+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=cc:47:40:bd:72:06:d0:59:19:9e:b3:bb:08:00 SRC=192.168.2.253 DST=192.168.2.13 LEN=175 TOS=0x00 PREC=0x00 TTL=64 ID=26869 DF PROTO=UDP SPT=53 DPT=38588 LEN=155 
+2026-12-02T11:59:14,173210+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=cc:47:40:bd:72:06:d0:59:19:9e:b3:bb:08:00 SRC=192.168.2.253 DST=192.168.2.13 LEN=85 TOS=0x00 PREC=0x00 TTL=64 ID=26884 DF PROTO=UDP SPT=53 DPT=39883 LEN=65 
+2026-12-02T11:59:14,278543+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=cc:47:40:bd:72:06:d0:59:19:9e:b3:bb:08:00 SRC=162.159.198.2 DST=192.168.2.13 LEN=147 TOS=0x04 PREC=0x00 TTL=52 ID=0 DF PROTO=UDP SPT=443 DPT=57968 LEN=127 
+2026-12-02T11:59:14,401724+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:59:14,540771+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:59:14,754235+07:00 wlan0: deauthenticating from d0:59:19:9e:b3:bc by local choice (Reason: 3=DEAUTH_LEAVING)
+2026-12-02T11:59:18,811755+07:00 wlan0: authenticate with d0:59:19:9e:b3:bc (local address=cc:47:40:bd:72:06)
+2026-12-02T11:59:18,811759+07:00 wlan0: send auth to d0:59:19:9e:b3:bc (try 1/3)
+2026-12-02T11:59:18,813335+07:00 wlan0: authenticated
+2026-12-02T11:59:18,814212+07:00 wlan0: associate with d0:59:19:9e:b3:bc (try 1/3)
+2026-12-02T11:59:18,815891+07:00 wlan0: RX AssocResp from d0:59:19:9e:b3:bc (capab=0x1831 status=0 aid=1)
+2026-12-02T11:59:18,928601+07:00 wlan0: associated
+2026-12-02T11:59:18,928811+07:00 wlan0: Limiting TX power to 30 (30 - 0) dBm as advertised by d0:59:19:9e:b3:bc
+2026-12-02T11:59:21,079409+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:59:21,291004+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T11:59:21,541003+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=74 TC=0 HOPLIMIT=255 FLOWLBL=1007089 PROTO=UDP SPT=5355 DPT=5355 LEN=34 
+2026-12-02T12:08:20,273515+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=cc:47:40:bd:72:06:d0:59:19:9e:b3:bb:08:00 SRC=34.36.133.15 DST=192.168.2.13 LEN=40 TOS=0x00 PREC=0x00 TTL=247 ID=45442 PROTO=TCP SPT=443 DPT=41190 WINDOW=1044 RES=0x00 ACK URGP=0 
+2026-12-02T12:22:50,999866+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=228 TC=0 HOPLIMIT=1 FLOWLBL=567405 PROTO=UDP SPT=27036 DPT=27036 LEN=188 
+2026-12-02T12:22:50,999929+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=89 TC=0 HOPLIMIT=1 FLOWLBL=567405 PROTO=UDP SPT=27036 DPT=27036 LEN=49 
+2026-12-02T12:22:53,866628+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=51 TOS=0x00 PREC=0x00 TTL=255 ID=12781 PROTO=UDP SPT=5355 DPT=5355 LEN=31 
+2026-12-02T12:22:53,977186+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=228 TC=0 HOPLIMIT=1 FLOWLBL=567405 PROTO=UDP SPT=27036 DPT=27036 LEN=188 
+2026-12-02T12:22:53,977253+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=89 TC=0 HOPLIMIT=1 FLOWLBL=567405 PROTO=UDP SPT=27036 DPT=27036 LEN=49 
+2026-12-02T12:22:54,797523+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=51 TOS=0x00 PREC=0x00 TTL=255 ID=13073 PROTO=UDP SPT=5355 DPT=5355 LEN=31 
+2026-12-02T12:22:56,047237+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=192.168.2.13 DST=224.0.0.252 LEN=51 TOS=0x00 PREC=0x00 TTL=255 ID=13210 PROTO=UDP SPT=5355 DPT=5355 LEN=31 
+2026-12-02T12:22:59,981496+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=89 TC=0 HOPLIMIT=1 FLOWLBL=567405 PROTO=UDP SPT=27036 DPT=27036 LEN=49 
+2026-12-02T12:23:17,990416+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC= SRC=fe80:0000:0000:0000:06f5:8a68:7334:1496 DST=ff02:0000:0000:0000:0000:0000:0000:0001 LEN=228 TC=0 HOPLIMIT=1 FLOWLBL=567405 PROTO=UDP SPT=27036 DPT=27036 LEN=188 
+2026-12-02T12:23:39,024302+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=38773 PROTO=2 
+2026-12-02T12:23:59,595985+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=103
+2026-12-02T12:23:59,596045+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=4294967169, lrc_seqno=4294967169, guc_id=103, flags=0x0 in Xwayland [37852]
+2026-12-02T12:23:59,596685+07:00 xe 0000:00:02.0: [drm] Xe device coredump has been created
+2026-12-02T12:23:59,596689+07:00 xe 0000:00:02.0: [drm] Check your /sys/class/drm/card0/device/devcoredump/data
+2026-12-02T12:26:50,493206+07:00 input: HAVIT TW967 PRO (AVRCP) as /devices/virtual/input/input31
+2026-12-02T12:59:54,755601+07:00 usb 1-2: USB disconnect, device number 3
+2026-12-02T13:00:31,783311+07:00 usb 1-2: new full-speed USB device number 6 using xhci_hcd
+2026-12-02T13:00:31,908352+07:00 usb 1-2: New USB device found, idVendor=32c2, idProduct=0066, bcdDevice=42.8a
+2026-12-02T13:00:31,908357+07:00 usb 1-2: New USB device strings: Mfr=0, Product=1, SerialNumber=0
+2026-12-02T13:00:31,908358+07:00 usb 1-2: Product: 2.4G Wireless
+2026-12-02T13:00:31,911285+07:00 input: 2.4G Wireless as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.0/0003:32C2:0066.0006/input/input32
+2026-12-02T13:00:31,991247+07:00 hid-generic 0003:32C2:0066.0006: input,hidraw2: USB HID v1.10 Keyboard [2.4G Wireless] on usb-0000:00:14.0-2/input0
+2026-12-02T13:00:31,994400+07:00 input: 2.4G Wireless Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:32C2:0066.0007/input/input33
+2026-12-02T13:00:31,994591+07:00 input: 2.4G Wireless as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:32C2:0066.0007/input/input34
+2026-12-02T13:00:31,994679+07:00 input: 2.4G Wireless Consumer Control as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:32C2:0066.0007/input/input35
+2026-12-02T13:00:32,045075+07:00 input: 2.4G Wireless System Control as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:32C2:0066.0007/input/input36
+2026-12-02T13:00:32,045243+07:00 hid-generic 0003:32C2:0066.0007: input,hiddev97,hidraw3: USB HID v1.10 Mouse [2.4G Wireless] on usb-0000:00:14.0-2/input1
+2026-12-02T13:01:33,203446+07:00 Bluetooth: hci0: AOSP extensions version v1.00
+2026-12-02T13:01:44,270428+07:00 input: HAVIT TW967 PRO (AVRCP) as /devices/virtual/input/input37
+2026-12-02T13:26:01,829712+07:00 xe 0000:00:02.0: [drm] Xe device coredump has been deleted.
+2026-12-02T14:44:38,719030+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=cc:47:40:bd:72:06:d0:59:19:9e:b3:bb:08:00 SRC=20.184.175.0 DST=192.168.2.13 LEN=40 TOS=0x00 PREC=0x00 TTL=247 ID=43564 PROTO=TCP SPT=443 DPT=42624 WINDOW=16385 RES=0x00 ACK URGP=0 
+2026-12-02T14:44:46,706387+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=cc:47:40:bd:72:06:d0:59:19:9e:b3:bb:08:00 SRC=20.184.175.0 DST=192.168.2.13 LEN=40 TOS=0x00 PREC=0x00 TTL=247 ID=59134 PROTO=TCP SPT=443 DPT=42624 WINDOW=16385 RES=0x00 ACK URGP=0 
+2026-12-02T14:44:54,705256+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=cc:47:40:bd:72:06:d0:59:19:9e:b3:bb:08:00 SRC=20.184.175.0 DST=192.168.2.13 LEN=40 TOS=0x00 PREC=0x00 TTL=247 ID=6338 PROTO=TCP SPT=443 DPT=42624 WINDOW=16385 RES=0x00 ACK URGP=0 
+2026-12-02T17:29:41,229949+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:40:c2:ba:5e:49:dc:86:dd SRC=fe80:0000:0000:0000:9117:5c4a:7b66:80bd DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=992759 PROTO=UDP SPT=50097 DPT=5355 LEN=41 
+2026-12-02T17:29:41,332184+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:40:c2:ba:5e:49:dc:08:00 SRC=192.168.2.2 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=28320 PROTO=UDP SPT=50097 DPT=5355 LEN=41 
+2026-12-02T17:29:42,868293+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:40:c2:ba:5e:49:dc:86:dd SRC=fe80:0000:0000:0000:9117:5c4a:7b66:80bd DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=40262 PROTO=UDP SPT=53658 DPT=5355 LEN=41 
+2026-12-02T17:29:42,970670+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:40:c2:ba:5e:49:dc:08:00 SRC=192.168.2.2 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=28321 PROTO=UDP SPT=53658 DPT=5355 LEN=41 
+2026-12-02T17:29:43,277907+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:40:c2:ba:5e:49:dc:86:dd SRC=fe80:0000:0000:0000:9117:5c4a:7b66:80bd DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=40262 PROTO=UDP SPT=53658 DPT=5355 LEN=41 
+2026-12-02T17:29:43,380361+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:40:c2:ba:5e:49:dc:08:00 SRC=192.168.2.2 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=28322 PROTO=UDP SPT=53658 DPT=5355 LEN=41 
+2026-12-02T18:18:51,430628+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=108
+2026-12-02T18:18:51,430676+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=4294967169, lrc_seqno=4294967169, guc_id=108, flags=0x0 in Xwayland [216364]
+2026-12-02T18:18:51,431620+07:00 xe 0000:00:02.0: [drm] Xe device coredump has been created
+2026-12-02T18:18:51,431629+07:00 xe 0000:00:02.0: [drm] Check your /sys/class/drm/card0/device/devcoredump/data
+2026-12-02T18:39:04,232222+07:00 xe 0000:00:02.0: [drm] *ERROR* Tile0: GT0: GuC engine reset request failed on 0:0 because 0x00000000
+2026-12-02T18:39:04,232227+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: trying reset from xe_guc_exec_queue_reset_failure_handler.cold [xe]
+2026-12-02T18:39:04,232332+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: reset queued
+2026-12-02T18:39:04,232369+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: trying reset from guc_exec_queue_timedout_job [xe]
+2026-12-02T18:39:04,232450+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: reset started
+2026-12-02T18:39:04,260423+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: reset done
+2026-12-02T19:06:27,363868+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=35303 PROTO=2 
+2026-12-02T19:06:42,621104+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=40797 PROTO=2 
+2026-12-02T19:06:46,205116+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=30766 PROTO=2 
+2026-12-02T19:08:22,153234+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=55726 PROTO=2 
+2026-12-02T19:08:42,735076+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=14574 PROTO=2 
+2026-12-02T19:09:14,888449+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=1909 PROTO=2 
+2026-12-02T19:10:34,452487+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=960571 PROTO=UDP SPT=53607 DPT=5355 LEN=41 
+2026-12-02T19:10:34,554887+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=38206 PROTO=UDP SPT=53607 DPT=5355 LEN=41 
+2026-12-02T19:10:34,964091+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=960571 PROTO=UDP SPT=53607 DPT=5355 LEN=41 
+2026-12-02T19:10:35,066822+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=38207 PROTO=UDP SPT=53607 DPT=5355 LEN=41 
+2026-12-02T19:10:35,478171+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=831112 PROTO=UDP SPT=62762 DPT=5355 LEN=41 
+2026-12-02T19:10:35,478227+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=38208 PROTO=UDP SPT=62762 DPT=5355 LEN=41 
+2026-12-02T19:10:35,989077+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=831112 PROTO=UDP SPT=62762 DPT=5355 LEN=41 
+2026-12-02T19:10:36,090980+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=38209 PROTO=UDP SPT=62762 DPT=5355 LEN=41 
+2026-12-02T19:10:40,596541+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=75980 PROTO=UDP SPT=52549 DPT=5355 LEN=41 
+2026-12-02T19:10:40,596722+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=38210 PROTO=UDP SPT=52549 DPT=5355 LEN=41 
+2026-12-02T19:10:41,518749+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=867739 PROTO=UDP SPT=61968 DPT=5355 LEN=41 
+2026-12-02T19:11:09,780151+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=19521 PROTO=2 
+2026-12-02T19:11:21,966153+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=40808 PROTO=2 
+2026-12-02T19:11:30,567251+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=42781 PROTO=2 
+2026-12-02T19:11:33,229511+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=973998 PROTO=UDP SPT=64483 DPT=5355 LEN=41 
+2026-12-02T19:11:33,331769+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10472 PROTO=UDP SPT=64483 DPT=5355 LEN=41 
+2026-12-02T19:11:33,741783+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=973998 PROTO=UDP SPT=64483 DPT=5355 LEN=41 
+2026-12-02T19:11:33,844052+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10473 PROTO=UDP SPT=64483 DPT=5355 LEN=41 
+2026-12-02T19:11:34,458363+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=861937 PROTO=UDP SPT=50310 DPT=5355 LEN=41 
+2026-12-02T19:11:34,560839+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10474 PROTO=UDP SPT=50310 DPT=5355 LEN=41 
+2026-12-02T19:11:34,867886+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=861937 PROTO=UDP SPT=50310 DPT=5355 LEN=41 
+2026-12-02T19:11:34,970727+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10475 PROTO=UDP SPT=50310 DPT=5355 LEN=41 
+2026-12-02T19:11:37,532112+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=363760 PROTO=UDP SPT=59593 DPT=5355 LEN=41 
+2026-12-02T19:11:37,532592+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10476 PROTO=UDP SPT=59593 DPT=5355 LEN=41 
+2026-12-02T19:11:38,042269+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=363760 PROTO=UDP SPT=59593 DPT=5355 LEN=41 
+2026-12-02T19:11:38,658127+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=462842 PROTO=UDP SPT=53714 DPT=5355 LEN=41 
+2026-12-02T19:13:24,947029+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=435440 PROTO=UDP SPT=59404 DPT=5355 LEN=41 
+2026-12-02T19:13:25,049505+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10484 PROTO=UDP SPT=59404 DPT=5355 LEN=41 
+2026-12-02T19:13:25,357122+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=865730 PROTO=UDP SPT=53822 DPT=5355 LEN=41 
+2026-12-02T19:13:25,459116+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10485 PROTO=UDP SPT=53822 DPT=5355 LEN=41 
+2026-12-02T19:13:25,766158+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=865730 PROTO=UDP SPT=53822 DPT=5355 LEN=41 
+2026-12-02T19:13:25,868397+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10486 PROTO=UDP SPT=53822 DPT=5355 LEN=41 
+2026-12-02T19:13:27,099545+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10487 PROTO=UDP SPT=55150 DPT=5355 LEN=41 
+2026-12-02T19:13:27,506976+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=174442 PROTO=UDP SPT=55150 DPT=5355 LEN=41 
+2026-12-02T19:13:27,609738+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10488 PROTO=UDP SPT=55150 DPT=5355 LEN=41 
+2026-12-02T19:13:30,682877+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=701401 PROTO=UDP SPT=53208 DPT=5355 LEN=41 
+2026-12-02T19:13:34,469939+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=519657 PROTO=UDP SPT=50370 DPT=5355 LEN=41 
+2026-12-02T19:18:11,152338+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=21656 PROTO=2 
+2026-12-02T19:18:32,861648+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=50143 PROTO=2 
+2026-12-02T19:19:55,284045+07:00 xe 0000:00:02.0: [drm] Xe device coredump has been deleted.
+2026-12-02T19:24:14,670202+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=33278 PROTO=2 
+2026-12-02T19:24:39,859891+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=39450 PROTO=2 
+2026-12-02T19:30:50,339743+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=41951 PROTO=2 
+2026-12-02T19:32:31,203044+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=10734 PROTO=2 
+2026-12-02T19:34:28,033922+07:00 usb 1-2: USB disconnect, device number 6
+2026-12-02T19:34:42,101424+07:00 Bluetooth: hci0: AOSP extensions version v1.00
+2026-12-02T19:34:47,596268+07:00 input: HAVIT TW967 PRO (AVRCP) as /devices/virtual/input/input38
+2026-12-02T19:36:00,236350+07:00 usb 1-2: new full-speed USB device number 7 using xhci_hcd
+2026-12-02T19:36:00,362229+07:00 usb 1-2: New USB device found, idVendor=32c2, idProduct=0066, bcdDevice=42.8a
+2026-12-02T19:36:00,362233+07:00 usb 1-2: New USB device strings: Mfr=0, Product=1, SerialNumber=0
+2026-12-02T19:36:00,362234+07:00 usb 1-2: Product: 2.4G Wireless
+2026-12-02T19:36:00,365531+07:00 input: 2.4G Wireless as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.0/0003:32C2:0066.0008/input/input39
+2026-12-02T19:36:00,462542+07:00 hid-generic 0003:32C2:0066.0008: input,hidraw2: USB HID v1.10 Keyboard [2.4G Wireless] on usb-0000:00:14.0-2/input0
+2026-12-02T19:36:00,465849+07:00 input: 2.4G Wireless Mouse as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:32C2:0066.0009/input/input40
+2026-12-02T19:36:00,465948+07:00 input: 2.4G Wireless as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:32C2:0066.0009/input/input41
+2026-12-02T19:36:00,466014+07:00 input: 2.4G Wireless Consumer Control as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:32C2:0066.0009/input/input42
+2026-12-02T19:36:00,516197+07:00 input: 2.4G Wireless System Control as /devices/pci0000:00/0000:00:14.0/usb1/1-2/1-2:1.1/0003:32C2:0066.0009/input/input43
+2026-12-02T19:36:00,516282+07:00 hid-generic 0003:32C2:0066.0009: input,hiddev97,hidraw3: USB HID v1.10 Mouse [2.4G Wireless] on usb-0000:00:14.0-2/input1
+2026-12-02T19:42:34,231122+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=4227 PROTO=2 
+2026-12-02T19:48:58,535815+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=33:33:00:01:00:03:dc:41:a9:03:fd:68:86:dd SRC=fe80:0000:0000:0000:f755:c6d3:038a:ecb9 DST=ff02:0000:0000:0000:0000:0000:0001:0003 LEN=81 TC=0 HOPLIMIT=1 FLOWLBL=795463 PROTO=UDP SPT=54057 DPT=5355 LEN=41 
+2026-12-02T19:48:58,637605+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fc:dc:41:a9:03:fd:68:08:00 SRC=192.168.2.6 DST=224.0.0.252 LEN=61 TOS=0x00 PREC=0x00 TTL=1 ID=10499 PROTO=UDP SPT=54057 DPT=5355 LEN=41 
+2026-12-02T19:49:01,197516+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=27107 PROTO=2 
+2026-12-02T19:49:53,113969+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=50409 PROTO=2 
+2026-12-02T19:50:02,944203+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=39115 PROTO=2 
+2026-12-02T19:50:29,261083+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=3804 PROTO=2 
+2026-12-02T19:52:10,943006+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=13967 PROTO=2 
+2026-12-02T19:53:49,246929+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=55288 PROTO=2 
+2026-12-02T19:54:21,194456+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=7687 PROTO=2 
+2026-12-02T19:55:47,926842+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=4812 PROTO=2 
+2026-12-02T19:57:48,246230+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=43351 PROTO=2 
+2026-12-02T19:58:52,962191+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=27545 PROTO=2 
+2026-12-02T19:59:03,202340+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=64836 PROTO=2 
+2026-12-02T20:00:10,990339+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=26148 PROTO=2 
+2026-12-02T20:02:11,309537+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=24348 PROTO=2 
+2026-12-02T20:03:54,527597+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=34181 PROTO=2 
+2026-12-02T20:04:07,225919+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=65423 PROTO=2 
+2026-12-02T20:04:19,922716+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=49356 PROTO=2 
+2026-12-02T20:04:55,455523+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=517 PROTO=2 
+2026-12-02T20:05:52,388836+07:00 [UFW BLOCK] IN=wlan0 OUT= MAC=01:00:5e:00:00:fb:f2:8e:b6:49:ea:ce:08:00 SRC=192.168.2.8 DST=224.0.0.251 LEN=32 TOS=0x00 PREC=0x00 TTL=1 ID=30714 PROTO=2 
+2026-12-02T20:48:29,210786+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=111
+2026-12-02T20:48:29,210838+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=4294967169, lrc_seqno=4294967169, guc_id=111, flags=0x0 in Xwayland [290431]
+2026-12-02T20:48:29,211977+07:00 xe 0000:00:02.0: [drm] Xe device coredump has been created
+2026-12-02T20:48:29,211986+07:00 xe 0000:00:02.0: [drm] Check your /sys/class/drm/card0/device/devcoredump/data
+2026-12-02T20:51:23,966202+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=57
+2026-12-02T20:51:23,966214+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=42273, lrc_seqno=42273, guc_id=57, flags=0x0 in Client-Win64-Sh [290957]
+2026-12-02T20:51:23,966264+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=42278, lrc_seqno=42278, guc_id=57, flags=0x0 in Client-Win64-Sh [290957]
+2026-12-02T20:51:23,966279+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=42283, lrc_seqno=42283, guc_id=57, flags=0x0 in Client-Win64-Sh [290957]
+2026-12-02T21:29:25,249138+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=104
+2026-12-02T21:29:25,249272+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=18431, lrc_seqno=18431, guc_id=104, flags=0x0 in Client-Win64-Sh [312858]
+2026-12-02T21:29:25,249399+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=18438, lrc_seqno=18438, guc_id=104, flags=0x0 in Client-Win64-Sh [312858]
+2026-12-02T21:29:25,249433+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=18440, lrc_seqno=18440, guc_id=104, flags=0x0 in Client-Win64-Sh [312858]
+2026-12-02T21:29:25,249460+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=18442, lrc_seqno=18442, guc_id=104, flags=0x0 in Client-Win64-Sh [312858]
+2026-12-02T21:29:25,249496+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=18444, lrc_seqno=18444, guc_id=104, flags=0x0 in Client-Win64-Sh [312858]
+2026-12-02T21:30:35,459909+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=68
+2026-12-02T21:30:35,460004+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=4294967169, lrc_seqno=4294967169, guc_id=68, flags=0x0 in Xwayland [3206]
+2026-12-02T21:45:08,384956+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Engine reset: engine_class=rcs, logical_mask: 0x1, guc_id=117
+2026-12-02T21:45:08,384994+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=17487, lrc_seqno=17487, guc_id=117, flags=0x0 in Client-Win64-Sh [324785]
+2026-12-02T21:45:08,385045+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=17494, lrc_seqno=17494, guc_id=117, flags=0x0 in Client-Win64-Sh [324785]
+2026-12-02T21:45:08,385077+07:00 xe 0000:00:02.0: [drm] Tile0: GT0: Timedout job: seqno=17499, lrc_seqno=17499, guc_id=117, flags=0x0 in Client-Win64-Sh [324785]

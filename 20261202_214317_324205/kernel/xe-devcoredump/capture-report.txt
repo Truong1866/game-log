@@ -1,0 +1,4 @@
+===== /sys/class/devcoredump/devcd3/data -> devcd3 =====
+Captured: devcd3
+===== /sys/class/drm/card0/device/devcoredump/data -> card0-devcoredump =====
+Captured: card0-devcoredump
